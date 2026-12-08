@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T08:54:05.207987+00:00",
+  "generatedAt": "2026-12-08T02:32:53.147831+00:00",
   "summary": {
     "candidateCount": 81,
     "coveredCandidateCount": 43,
     "verifiedPolicyCount": 132,
     "monitoredFeedCount": 22,
-    "successfulFeedCount": 21,
-    "failedFeedCount": 1,
-    "reviewQueueCount": 258
+    "successfulFeedCount": 22,
+    "failedFeedCount": 0,
+    "reviewQueueCount": 265
   },
   "candidates": [
     {
@@ -23,7 +23,7 @@
       "candidateId": "taipei-沈伯洋",
       "candidateName": "沈伯洋",
       "verifiedPolicyCount": 7,
-      "reviewQueueCount": 7,
+      "reviewQueueCount": 6,
       "status": "verified"
     },
     {
@@ -39,7 +39,7 @@
       "candidateId": "taipei-唐新民",
       "candidateName": "唐新民",
       "verifiedPolicyCount": 0,
-      "reviewQueueCount": 0,
+      "reviewQueueCount": 1,
       "status": "monitoring"
     },
     {
@@ -47,7 +47,7 @@
       "candidateId": "taipei-蔣萬安",
       "candidateName": "蔣萬安",
       "verifiedPolicyCount": 0,
-      "reviewQueueCount": 7,
+      "reviewQueueCount": 4,
       "status": "monitoring"
     },
     {
@@ -87,7 +87,7 @@
       "candidateId": "taoyuan-張善政",
       "candidateName": "張善政",
       "verifiedPolicyCount": 1,
-      "reviewQueueCount": 10,
+      "reviewQueueCount": 9,
       "status": "verified"
     },
     {
@@ -95,7 +95,7 @@
       "candidateId": "taoyuan-黃世杰",
       "candidateName": "黃世杰",
       "verifiedPolicyCount": 5,
-      "reviewQueueCount": 11,
+      "reviewQueueCount": 10,
       "status": "verified"
     },
     {
@@ -103,7 +103,7 @@
       "candidateId": "taichung-何欣純",
       "candidateName": "何欣純",
       "verifiedPolicyCount": 3,
-      "reviewQueueCount": 7,
+      "reviewQueueCount": 6,
       "status": "verified"
     },
     {
@@ -111,7 +111,7 @@
       "candidateId": "taichung-江啟臣",
       "candidateName": "江啟臣",
       "verifiedPolicyCount": 3,
-      "reviewQueueCount": 5,
+      "reviewQueueCount": 4,
       "status": "verified"
     },
     {
@@ -127,7 +127,7 @@
       "candidateId": "tainan-謝龍介",
       "candidateName": "謝龍介",
       "verifiedPolicyCount": 2,
-      "reviewQueueCount": 9,
+      "reviewQueueCount": 10,
       "status": "verified"
     },
     {
@@ -135,7 +135,7 @@
       "candidateId": "tainan-蕭燐洪",
       "candidateName": "蕭燐洪",
       "verifiedPolicyCount": 0,
-      "reviewQueueCount": 2,
+      "reviewQueueCount": 1,
       "status": "monitoring"
     },
     {
@@ -151,7 +151,7 @@
       "candidateId": "tainan-陳亭妃",
       "candidateName": "陳亭妃",
       "verifiedPolicyCount": 4,
-      "reviewQueueCount": 10,
+      "reviewQueueCount": 11,
       "status": "verified"
     },
     {
@@ -167,7 +167,7 @@
       "candidateId": "kaohsiung-賴瑞隆",
       "candidateName": "賴瑞隆",
       "verifiedPolicyCount": 2,
-      "reviewQueueCount": 2,
+      "reviewQueueCount": 3,
       "status": "verified"
     },
     {
@@ -199,7 +199,7 @@
       "candidateId": "keelung-謝國樑",
       "candidateName": "謝國樑",
       "verifiedPolicyCount": 4,
-      "reviewQueueCount": 10,
+      "reviewQueueCount": 12,
       "status": "verified"
     },
     {
@@ -215,7 +215,7 @@
       "candidateId": "keelung-童子瑋",
       "candidateName": "童子瑋",
       "verifiedPolicyCount": 9,
-      "reviewQueueCount": 11,
+      "reviewQueueCount": 12,
       "status": "verified"
     },
     {
@@ -247,7 +247,7 @@
       "candidateId": "hsinchu-county-鄭朝方",
       "candidateName": "鄭朝方",
       "verifiedPolicyCount": 5,
-      "reviewQueueCount": 3,
+      "reviewQueueCount": 5,
       "status": "verified"
     },
     {
@@ -255,7 +255,7 @@
       "candidateId": "hsinchu-county-朱定瑀",
       "candidateName": "朱定瑀",
       "verifiedPolicyCount": 0,
-      "reviewQueueCount": 1,
+      "reviewQueueCount": 0,
       "status": "monitoring"
     },
     {
@@ -263,7 +263,7 @@
       "candidateId": "hsinchu-county-徐欣瑩",
       "candidateName": "徐欣瑩",
       "verifiedPolicyCount": 4,
-      "reviewQueueCount": 2,
+      "reviewQueueCount": 3,
       "status": "verified"
     },
     {
@@ -271,7 +271,7 @@
       "candidateId": "miaoli-陳品安",
       "candidateName": "陳品安",
       "verifiedPolicyCount": 7,
-      "reviewQueueCount": 6,
+      "reviewQueueCount": 5,
       "status": "verified"
     },
     {
@@ -279,7 +279,7 @@
       "candidateId": "miaoli-鍾東錦",
       "candidateName": "鍾東錦",
       "verifiedPolicyCount": 9,
-      "reviewQueueCount": 9,
+      "reviewQueueCount": 8,
       "status": "verified"
     },
     {
@@ -319,7 +319,7 @@
       "candidateId": "nantou-温世政",
       "candidateName": "温世政",
       "verifiedPolicyCount": 1,
-      "reviewQueueCount": 5,
+      "reviewQueueCount": 6,
       "status": "verified"
     },
     {
@@ -343,7 +343,7 @@
       "candidateId": "yunlin-張嘉郡",
       "candidateName": "張嘉郡",
       "verifiedPolicyCount": 3,
-      "reviewQueueCount": 1,
+      "reviewQueueCount": 0,
       "status": "verified"
     },
     {
@@ -351,7 +351,7 @@
       "candidateId": "yunlin-劉建國",
       "candidateName": "劉建國",
       "verifiedPolicyCount": 2,
-      "reviewQueueCount": 1,
+      "reviewQueueCount": 0,
       "status": "verified"
     },
     {
@@ -383,7 +383,7 @@
       "candidateId": "chiayi-city-張啓楷",
       "candidateName": "張啓楷",
       "verifiedPolicyCount": 1,
-      "reviewQueueCount": 0,
+      "reviewQueueCount": 4,
       "status": "verified"
     },
     {
@@ -391,7 +391,7 @@
       "candidateId": "chiayi-city-王美惠",
       "candidateName": "王美惠",
       "verifiedPolicyCount": 1,
-      "reviewQueueCount": 0,
+      "reviewQueueCount": 8,
       "status": "verified"
     },
     {
@@ -407,7 +407,7 @@
       "candidateId": "chiayi-county-吳品叡",
       "candidateName": "吳品叡",
       "verifiedPolicyCount": 1,
-      "reviewQueueCount": 8,
+      "reviewQueueCount": 7,
       "status": "verified"
     },
     {
@@ -447,7 +447,7 @@
       "candidateId": "yilan-吳宗憲",
       "candidateName": "吳宗憲",
       "verifiedPolicyCount": 2,
-      "reviewQueueCount": 7,
+      "reviewQueueCount": 6,
       "status": "verified"
     },
     {
@@ -463,7 +463,7 @@
       "candidateId": "yilan-林國漳",
       "candidateName": "林國漳",
       "verifiedPolicyCount": 2,
-      "reviewQueueCount": 9,
+      "reviewQueueCount": 8,
       "status": "verified"
     },
     {
@@ -479,7 +479,7 @@
       "candidateId": "taitung-陳瑩",
       "candidateName": "陳瑩",
       "verifiedPolicyCount": 2,
-      "reviewQueueCount": 8,
+      "reviewQueueCount": 9,
       "status": "verified"
     },
     {
@@ -487,7 +487,7 @@
       "candidateId": "taitung-吳秀華",
       "candidateName": "吳秀華",
       "verifiedPolicyCount": 2,
-      "reviewQueueCount": 7,
+      "reviewQueueCount": 9,
       "status": "verified"
     },
     {
@@ -551,7 +551,7 @@
       "candidateId": "penghu-陳振中",
       "candidateName": "陳振中",
       "verifiedPolicyCount": 3,
-      "reviewQueueCount": 1,
+      "reviewQueueCount": 3,
       "status": "verified"
     },
     {
@@ -599,7 +599,7 @@
       "candidateId": "kinmen-陳玉珍",
       "candidateName": "陳玉珍",
       "verifiedPolicyCount": 2,
-      "reviewQueueCount": 5,
+      "reviewQueueCount": 4,
       "status": "verified"
     },
     {
@@ -607,7 +607,7 @@
       "candidateId": "kinmen-李文良",
       "candidateName": "李文良",
       "verifiedPolicyCount": 4,
-      "reviewQueueCount": 5,
+      "reviewQueueCount": 3,
       "status": "verified"
     },
     {
@@ -623,7 +623,7 @@
       "candidateId": "kinmen-張國威",
       "candidateName": "張國威",
       "verifiedPolicyCount": 1,
-      "reviewQueueCount": 4,
+      "reviewQueueCount": 3,
       "status": "verified"
     },
     {
@@ -669,8 +669,8 @@
     {
       "countyId": "chiayi-city",
       "url": "https://news.google.com/rss/search?q=2026%20%E5%98%89%E7%BE%A9%E5%B8%82%20%E9%95%B7%20%E9%81%B8%E8%88%89%20%28%E6%94%BF%E8%A6%8B%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E9%A1%98%E6%99%AF%20OR%20%E6%96%B9%E6%A1%88%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "status": "unreachable",
-      "itemCount": 0
+      "status": "reachable",
+      "itemCount": 13
     },
     {
       "countyId": "chiayi-county",
@@ -688,7 +688,7 @@
       "countyId": "hsinchu-county",
       "url": "https://news.google.com/rss/search?q=2026%20%E6%96%B0%E7%AB%B9%E7%B8%A3%20%E9%95%B7%20%E9%81%B8%E8%88%89%20%28%E6%94%BF%E8%A6%8B%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E9%A1%98%E6%99%AF%20OR%20%E6%96%B9%E6%A1%88%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "status": "reachable",
-      "itemCount": 6
+      "itemCount": 8
     },
     {
       "countyId": "hualien",
@@ -700,19 +700,19 @@
       "countyId": "kaohsiung",
       "url": "https://news.google.com/rss/search?q=2026%20%E9%AB%98%E9%9B%84%E5%B8%82%20%E9%95%B7%20%E9%81%B8%E8%88%89%20%28%E6%94%BF%E8%A6%8B%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E9%A1%98%E6%99%AF%20OR%20%E6%96%B9%E6%A1%88%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "status": "reachable",
-      "itemCount": 6
+      "itemCount": 7
     },
     {
       "countyId": "keelung",
       "url": "https://news.google.com/rss/search?q=2026%20%E5%9F%BA%E9%9A%86%E5%B8%82%20%E9%95%B7%20%E9%81%B8%E8%88%89%20%28%E6%94%BF%E8%A6%8B%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E9%A1%98%E6%99%AF%20OR%20%E6%96%B9%E6%A1%88%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "status": "reachable",
-      "itemCount": 21
+      "itemCount": 24
     },
     {
       "countyId": "kinmen",
       "url": "https://news.google.com/rss/search?q=2026%20%E9%87%91%E9%96%80%E7%B8%A3%20%E9%95%B7%20%E9%81%B8%E8%88%89%20%28%E6%94%BF%E8%A6%8B%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E9%A1%98%E6%99%AF%20OR%20%E6%96%B9%E6%A1%88%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "status": "reachable",
-      "itemCount": 14
+      "itemCount": 10
     },
     {
       "countyId": "lienchiang",
@@ -724,13 +724,13 @@
       "countyId": "miaoli",
       "url": "https://news.google.com/rss/search?q=2026%20%E8%8B%97%E6%A0%97%E7%B8%A3%20%E9%95%B7%20%E9%81%B8%E8%88%89%20%28%E6%94%BF%E8%A6%8B%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E9%A1%98%E6%99%AF%20OR%20%E6%96%B9%E6%A1%88%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "status": "reachable",
-      "itemCount": 15
+      "itemCount": 13
     },
     {
       "countyId": "nantou",
       "url": "https://news.google.com/rss/search?q=2026%20%E5%8D%97%E6%8A%95%E7%B8%A3%20%E9%95%B7%20%E9%81%B8%E8%88%89%20%28%E6%94%BF%E8%A6%8B%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E9%A1%98%E6%99%AF%20OR%20%E6%96%B9%E6%A1%88%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "status": "reachable",
-      "itemCount": 13
+      "itemCount": 14
     },
     {
       "countyId": "newtaipei",
@@ -742,7 +742,7 @@
       "countyId": "penghu",
       "url": "https://news.google.com/rss/search?q=2026%20%E6%BE%8E%E6%B9%96%E7%B8%A3%20%E9%95%B7%20%E9%81%B8%E8%88%89%20%28%E6%94%BF%E8%A6%8B%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E9%A1%98%E6%99%AF%20OR%20%E6%96%B9%E6%A1%88%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "status": "reachable",
-      "itemCount": 4
+      "itemCount": 6
     },
     {
       "countyId": "pingtung",
@@ -754,59 +754,54 @@
       "countyId": "taichung",
       "url": "https://news.google.com/rss/search?q=2026%20%E5%8F%B0%E4%B8%AD%E5%B8%82%20%E9%95%B7%20%E9%81%B8%E8%88%89%20%28%E6%94%BF%E8%A6%8B%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E9%A1%98%E6%99%AF%20OR%20%E6%96%B9%E6%A1%88%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "status": "reachable",
-      "itemCount": 13
+      "itemCount": 11
     },
     {
       "countyId": "tainan",
       "url": "https://news.google.com/rss/search?q=2026%20%E5%8F%B0%E5%8D%97%E5%B8%82%20%E9%95%B7%20%E9%81%B8%E8%88%89%20%28%E6%94%BF%E8%A6%8B%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E9%A1%98%E6%99%AF%20OR%20%E6%96%B9%E6%A1%88%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "status": "reachable",
-      "itemCount": 21
+      "itemCount": 22
     },
     {
       "countyId": "taipei",
       "url": "https://news.google.com/rss/search?q=2026%20%E5%8F%B0%E5%8C%97%E5%B8%82%20%E9%95%B7%20%E9%81%B8%E8%88%89%20%28%E6%94%BF%E8%A6%8B%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E9%A1%98%E6%99%AF%20OR%20%E6%96%B9%E6%A1%88%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "status": "reachable",
-      "itemCount": 14
+      "itemCount": 11
     },
     {
       "countyId": "taitung",
       "url": "https://news.google.com/rss/search?q=2026%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%20%E9%95%B7%20%E9%81%B8%E8%88%89%20%28%E6%94%BF%E8%A6%8B%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E9%A1%98%E6%99%AF%20OR%20%E6%96%B9%E6%A1%88%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "status": "reachable",
-      "itemCount": 15
+      "itemCount": 18
     },
     {
       "countyId": "taoyuan",
       "url": "https://news.google.com/rss/search?q=2026%20%E6%A1%83%E5%9C%92%E5%B8%82%20%E9%95%B7%20%E9%81%B8%E8%88%89%20%28%E6%94%BF%E8%A6%8B%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E9%A1%98%E6%99%AF%20OR%20%E6%96%B9%E6%A1%88%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "status": "reachable",
-      "itemCount": 21
+      "itemCount": 19
     },
     {
       "countyId": "yilan",
       "url": "https://news.google.com/rss/search?q=2026%20%E5%AE%9C%E8%98%AD%E7%B8%A3%20%E9%95%B7%20%E9%81%B8%E8%88%89%20%28%E6%94%BF%E8%A6%8B%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E9%A1%98%E6%99%AF%20OR%20%E6%96%B9%E6%A1%88%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "status": "reachable",
-      "itemCount": 16
+      "itemCount": 14
     },
     {
       "countyId": "yunlin",
       "url": "https://news.google.com/rss/search?q=2026%20%E9%9B%B2%E6%9E%97%E7%B8%A3%20%E9%95%B7%20%E9%81%B8%E8%88%89%20%28%E6%94%BF%E8%A6%8B%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E9%A1%98%E6%99%AF%20OR%20%E6%96%B9%E6%A1%88%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "status": "reachable",
-      "itemCount": 2
+      "itemCount": 0
     }
   ],
-  "failedFeeds": [
-    {
-      "countyId": "chiayi-city",
-      "reason": "HTTPError"
-    }
-  ],
+  "failedFeeds": [],
   "reviewQueue": [
     {
       "id": "changhua-陳素月-9ea33b275520",
       "countyId": "changhua",
       "candidateId": "changhua-陳素月",
       "candidateName": "陳素月",
-      "title": "彰化縣長政見會 魏平政再轟老人健保表決缺席 陳素月列千億建設成果 - udn",
-      "sourceName": "udn",
+      "title": "彰化縣長政見會 魏平政再轟老人健保表決缺席 陳素月列千億建設成果 - UDN",
+      "sourceName": "UDN",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94WTNzYU1GTWpMbkMxODNBazZ6UUdkVHFJNlRfVDBybE1OUTR6Zjh3SFV4NkI0MnRHS3JSdkFaNDZad3A4RFI5RlhjNjFLVVl4aVJr0gFYQVVfeXFMUFBYcjloajhYMklXWjBfcG5vbDlZd29JQ01QazlONkMzM2R2YVJfVERHTEtlYkF2ZFFSM3pFbEczR09JeENmcDdDTEE3cmIxSDhZbUJkanFSUQ?oc=5",
       "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
@@ -838,8 +833,8 @@
       "countyId": "changhua",
       "candidateId": "changhua-魏平政",
       "candidateName": "魏平政",
-      "title": "彰化縣長政見會 魏平政再轟老人健保表決缺席 陳素月列千億建設成果 - udn",
-      "sourceName": "udn",
+      "title": "彰化縣長政見會 魏平政再轟老人健保表決缺席 陳素月列千億建設成果 - UDN",
+      "sourceName": "UDN",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94WTNzYU1GTWpMbkMxODNBazZ6UUdkVHFJNlRfVDBybE1OUTR6Zjh3SFV4NkI0MnRHS3JSdkFaNDZad3A4RFI5RlhjNjFLVVl4aVJr0gFYQVVfeXFMUFBYcjloajhYMklXWjBfcG5vbDlZd29JQ01QazlONkMzM2R2YVJfVERHTEtlYkF2ZFFSM3pFbEczR09JeENmcDdDTEE3cmIxSDhZbUJkanFSUQ?oc=5",
       "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
@@ -867,6 +862,138 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
+      "id": "chiayi-city-張啓楷-ce76d63da851",
+      "countyId": "chiayi-city",
+      "candidateId": "chiayi-city-張啓楷",
+      "candidateName": "張啓楷",
+      "title": "張啓楷再被調侃「小解」！批王美惠收割功勞 王：政見不是用嘴說就好 - 台視新聞網",
+      "sourceName": "台視新聞網",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95ODlnaFVyckxmcWt0SGwxQkhUNmVjWnRNOWRFS2pFenhEWEhraGlENnkxTllRU3Z2WTBlaHU2QXNMVUtNSGhVenMzYlVYSHVGcWoxSW5qVQ?oc=5",
+      "publishedAt": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "chiayi-city-張啓楷-8ecd5e79e863",
+      "countyId": "chiayi-city",
+      "candidateId": "chiayi-city-張啓楷",
+      "candidateName": "張啓楷",
+      "title": "張啓楷政見發表會端政策牛肉 嘉市新建2000戶社宅、普發6000元 - UDN",
+      "sourceName": "UDN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNlllSFoxbTE0MHJLTTB0Zy1WYTFXOXdUbTJwaUxMajdFNXFxcXZkYzBWSDhiTnZxMUNQNW1qYWJmLVZCX3ZHSTU4XzBuSF9qLTh30gFYQVVfeXFMT1EyTnlucldpWUJoZnpBM3Z5d1pNd1VobHVvTEFUX2UxZkF1VmRSYkxwVWRFaUtQSTM1eWl5bVFFcmwwQnQ2MFBnRUx6dU1WN0ViSjRjMm5fbw?oc=5",
+      "publishedAt": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "chiayi-city-張啓楷-236eb8a1dce0",
+      "countyId": "chiayi-city",
+      "candidateId": "chiayi-city-張啓楷",
+      "candidateName": "張啓楷",
+      "title": "張啓楷質疑輕軌政見跳票王美惠：須完善規劃| 2026九合一選舉 - UDN",
+      "sourceName": "UDN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMS0hCU0FVNEk4UnN0TEdvZ2RHeUNaNUdmaHBIWlFiUjZ5SDVsMHZ4RFIxMDBhSzFtVHl4YmlvYXlXbkpsMEZPZW8tYUxLNS1qd29zYnhoemc?oc=5",
+      "publishedAt": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "chiayi-city-張啓楷-39a8148c2458",
+      "countyId": "chiayi-city",
+      "candidateId": "chiayi-city-張啓楷",
+      "candidateName": "張啓楷",
+      "title": "張啓楷質疑輕軌政見跳票王美惠：須完善規劃| 地方 - 中央社 CNA",
+      "sourceName": "中央社 CNA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Zc0lfWXJqNjJfSUpCOWdLWEdxd3pOaUtON2VaZnBXOFNjSVIydk5LZW1nMWJmdHdpeVBrZW5xRlFWOGNwLWJ5WExJbmUwYkROR2ZlSmxCWkdnamxLRzZN?oc=5",
+      "publishedAt": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "chiayi-city-王美惠-ec783abda69b",
+      "countyId": "chiayi-city",
+      "candidateId": "chiayi-city-王美惠",
+      "candidateName": "王美惠",
+      "title": "中選會致送市長當選證書 王美惠承諾一天當兩天用逐一落實政見 - 焦點時報",
+      "sourceName": "焦點時報",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85TzB6ZHFyTmJsbmlOOEljbWZDNURObDR3UGNUd0RTNTUzb2pBTzg3VHBkSEtWUmVFcmN3YU80VWl3LS1ka2RhM0QycGQzZDRSOHRURXUwRQ?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 10:54:21 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "chiayi-city-王美惠-85a799f91826",
+      "countyId": "chiayi-city",
+      "candidateId": "chiayi-city-王美惠",
+      "candidateName": "王美惠",
+      "title": "中選會致送當選證書王美惠：落實打造宜居城市政見- 地方 - 華視新聞網",
+      "sourceName": "華視新聞網",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4UEI3Q2M0dVhldE1MeGtFOTRJSjlTSmltUjBLWlNENjJrWGxPWDkzbnFKc1RmTjlRNW52TmFjQnVKYm9KN1pQSjJPdURoQWg0Vmd2MUc2cmo3ekMzV3l3ZGJRZDdYVVVuRXdJVGtn?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 09:11:50 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "chiayi-city-王美惠-3d306e9a7229",
+      "countyId": "chiayi-city",
+      "candidateId": "chiayi-city-王美惠",
+      "candidateName": "王美惠",
+      "title": "嘉義市長政見會 王美惠拋照顧藍圖 - Yahoo新聞",
+      "sourceName": "Yahoo新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPeGY3Q2hvUTFUYkVqTzBxY2tiZzNveVRMZFdwYUVMZVlQMF9GTGUwRUhsTEZ5NGpsb0V2ajR6V1Z4bVdGM2JUcmM1VldObDhKbnNjZ0NtdFJXNGQ3T0NwdkNwYlE2V3lDaGVBZ1pqU2hCalhBS0h0Y1JsZ1ZWRGtLN0RKNEVVT2NMTkdaUFBRak9rVHpuWm1XZmJ3Z2dibVkyZU82QUZSN1hCbmF0cWFPcEJqVkw5am5qVUZ1OEE4UndERVFWT3NRQjRGZzBCc2VURWZtTEFIbzhYQXAyRUNzX1hrQjdoSGRRRjZDQlh3QW40WEpkb3VOVGowV1NVekFEalNIS0NGVVA?oc=5",
+      "publishedAt": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "chiayi-city-王美惠-ce62c70acd8f",
+      "countyId": "chiayi-city",
+      "candidateId": "chiayi-city-王美惠",
+      "candidateName": "王美惠",
+      "title": "嘉義市長政見會聚焦輕軌與水庫光電 王美惠駁蘭潭光電是假議題 - UDN",
+      "sourceName": "UDN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8tcW1RbW9icUtNaDNvdWxnZy1vS3J2dVpKRWpiYmY0NmZwN2FuY0cwM1A5WnJJSGdVN1huNHFtNWp2alhEYklaNEpwNVdTYWI4OUFv0gFYQVVfeXFMTjhTdHJGai0wTE5Id2RJTU1aSjdnZGZxdlFOcGlsOG5nUHdHR1d0aXdvdXVFdmZKN0xQNHRUTmpRNE43SHExRkd4U0JQMVUwRGhSeVNIbERYNw?oc=5",
+      "publishedAt": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "chiayi-city-王美惠-ce76d63da851",
+      "countyId": "chiayi-city",
+      "candidateId": "chiayi-city-王美惠",
+      "candidateName": "王美惠",
+      "title": "張啓楷再被調侃「小解」！批王美惠收割功勞 王：政見不是用嘴說就好 - 台視新聞網",
+      "sourceName": "台視新聞網",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95ODlnaFVyckxmcWt0SGwxQkhUNmVjWnRNOWRFS2pFenhEWEhraGlENnkxTllRU3Z2WTBlaHU2QXNMVUtNSGhVenMzYlVYSHVGcWoxSW5qVQ?oc=5",
+      "publishedAt": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "chiayi-city-王美惠-236eb8a1dce0",
+      "countyId": "chiayi-city",
+      "candidateId": "chiayi-city-王美惠",
+      "candidateName": "王美惠",
+      "title": "張啓楷質疑輕軌政見跳票王美惠：須完善規劃| 2026九合一選舉 - UDN",
+      "sourceName": "UDN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMS0hCU0FVNEk4UnN0TEdvZ2RHeUNaNUdmaHBIWlFiUjZ5SDVsMHZ4RFIxMDBhSzFtVHl4YmlvYXlXbkpsMEZPZW8tYUxLNS1qd29zYnhoemc?oc=5",
+      "publishedAt": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "chiayi-city-王美惠-39a8148c2458",
+      "countyId": "chiayi-city",
+      "candidateId": "chiayi-city-王美惠",
+      "candidateName": "王美惠",
+      "title": "張啓楷質疑輕軌政見跳票王美惠：須完善規劃| 地方 - 中央社 CNA",
+      "sourceName": "中央社 CNA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Zc0lfWXJqNjJfSUpCOWdLWEdxd3pOaUtON2VaZnBXOFNjSVIydk5LZW1nMWJmdHdpeVBrZW5xRlFWOGNwLWJ5WExJbmUwYkROR2ZlSmxCWkdnamxLRzZN?oc=5",
+      "publishedAt": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "chiayi-city-王美惠-00b880fc9c22",
+      "countyId": "chiayi-city",
+      "candidateId": "chiayi-city-王美惠",
+      "candidateName": "王美惠",
+      "title": "接當選證書 蔡易餘、王美惠承諾兌現政見 - 自由時報",
+      "sourceName": "自由時報",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qeTVKeXZfMTh4bUc4ejh4UjN6ZGtyeGV2MUNWS1dqYzh3NUt3ZUJBRjRyaDJPQVN1a0Y5QjgwbkV0S04yY3d0a1Y3NUwzYjFTaXZvc192WEZBdHAxSGVPbmxBVHd1RkFi0gFoQVVfeXFMTWp5NUp5dl8xOHhtRzh6OHhSM3pka3J4ZXYxQ1ZLV2pjOHc1S3dlQkFGNHJoMk9BU3VrRjlCODBuRXRLTjJjd3RrVjc1TDNiMVNpdm9zX3ZYRkF0cDFIZU9ubEFUd3VGQWI?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 21:30:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
       "id": "chiayi-county-吳品叡-37baa2048ad2",
       "countyId": "chiayi-county",
       "candidateId": "chiayi-county-吳品叡",
@@ -878,14 +1005,14 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "chiayi-county-吳品叡-f28dda2de94f",
+      "id": "chiayi-county-吳品叡-4bbfb1da3a3c",
       "countyId": "chiayi-county",
       "candidateId": "chiayi-county-吳品叡",
       "candidateName": "吳品叡",
-      "title": "嘉縣長選舉公辦政見 蔡易餘提「全齡守護」共享經濟 吳品叡追問為何不支持長者健保補助 - 觀傳媒",
-      "sourceName": "觀傳媒",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQYktuQ0dMV3NGbloxM2lLOXVMOHcyRFFMNUZHMXFHUE0xMkZoZjlfSG5STHBpaWVsbE0xM01sM29iR09fczFOQ3M5cWk3dmpEU2lfclVocw?oc=5",
-      "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "title": "嘉義縣長候選人政見交鋒 蔡易餘推全齡守護、吳品叡提守護嘉園 - Yahoo新聞",
+      "sourceName": "Yahoo新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQTnpOLU5INjdpalpidFg1MmZzQnctUXNJQkhVWGNvdFV3VFdPQmpfa1hOQWVBbUJfNk1jN1VsMktPNlJkSldMejhCY2t5MFVkRVh3cUVNaF93UDNXMFBELU1DRDF4MDIyMjFlWWx1amRmQ1FJTklwcVVMSDAxejVqWmxEbkFfaWFQSjBLUnVUU2VLZkEzZXFManBRS0JEMjhsOWhRUXNSRWktQUZJaVdKOEQwUHowdmcyeC1jQUlZLUNibzhqY0Nrb2FGeTRqZWtnWU1HUm9PMzY0cGdhcU92MjRTRUI2Y2owSjZWZjRtaDEyMG5IbTVJNl9mUV9Eb29jTDVmMEpPbWhxTXBzTGJidUhhODhhRkVIZlpzQ1JSa1p1QnJmbFJCQkFDR3lYNlpYQzNINlhsc1U4aXB1OVNhUllQb193dVpwdXN2cDlzZFdvM2ZDeXZzZzM2dVJnSzN1TkJhc2RUOEJCZ1ZVVnREZ1lfRFlBcjR0dm9JRHd6VlFxdlBoSGt2X2JXRExTMFVBSjdaSnRQMVZlZw?oc=5",
+      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -900,13 +1027,13 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "chiayi-county-吳品叡-a89cf2a9b8ed",
+      "id": "chiayi-county-吳品叡-0ad30276fde5",
       "countyId": "chiayi-county",
       "candidateId": "chiayi-county-吳品叡",
       "candidateName": "吳品叡",
-      "title": "嘉義縣長政見發表會拚福利 吳品叡推第一胎補助6萬、長者健保免費 - UDN",
+      "title": "嘉義縣長政見發表會拚福利吳品叡推第一胎補助6萬、長者健保免費| 2026九合一選舉 - UDN",
       "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xekFoQ0RBallvdE9JbWYtRDBqa3Z4YlozRERqYTNDZXV3cS1memxvX2JnOVZkZjhFbXVkdUhTV2hpUTMxZWRidGVKVldkcm1Sc2Yw0gFYQVVfeXFMTVc3SUdzdXNOMGcwMlNjdTVCNE5UNU5BbHB6cUptalFfWmJvbHhHUlFYZzR4aGtPa0EwUXRkY21FbEozQVRFVERiQjVPMEw4b3dwSEludlZMMg?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zUnNjbXctSjZDS1NITUVDTUc5VFdZaWs3NlMxRndzaENqWE9uOU1ZdWtCZWoxaS12d0JXUDBqUHhkMDN5YW10YXVvY1NTT0JURnU3SGxFVEI?oc=5",
       "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
@@ -944,17 +1071,6 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "chiayi-county-吳品叡-70b11854416a",
-      "countyId": "chiayi-county",
-      "candidateId": "chiayi-county-吳品叡",
-      "candidateName": "吳品叡",
-      "title": "陳其邁赴嘉義陪同蔡易餘車掃吳品叡提出警消升級政策| 政治 - 中央社 CNA",
-      "sourceName": "中央社 CNA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnMUVhSGxPeWxMUFBuWmRfWDB0aTgySGhURkFaQ2pKREdLZVhQSkdybjZ0dmFIM2t5bktmRm5IbV9KV3BYc0FLczZhN3FMeEt6WUxOZ2RKWlYxcmxYWDdZ?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
       "id": "chiayi-county-蔡易餘-37baa2048ad2",
       "countyId": "chiayi-county",
       "candidateId": "chiayi-county-蔡易餘",
@@ -966,14 +1082,14 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "chiayi-county-蔡易餘-f28dda2de94f",
+      "id": "chiayi-county-蔡易餘-4bbfb1da3a3c",
       "countyId": "chiayi-county",
       "candidateId": "chiayi-county-蔡易餘",
       "candidateName": "蔡易餘",
-      "title": "嘉縣長選舉公辦政見 蔡易餘提「全齡守護」共享經濟 吳品叡追問為何不支持長者健保補助 - 觀傳媒",
-      "sourceName": "觀傳媒",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQYktuQ0dMV3NGbloxM2lLOXVMOHcyRFFMNUZHMXFHUE0xMkZoZjlfSG5STHBpaWVsbE0xM01sM29iR09fczFOQ3M5cWk3dmpEU2lfclVocw?oc=5",
-      "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "title": "嘉義縣長候選人政見交鋒 蔡易餘推全齡守護、吳品叡提守護嘉園 - Yahoo新聞",
+      "sourceName": "Yahoo新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQTnpOLU5INjdpalpidFg1MmZzQnctUXNJQkhVWGNvdFV3VFdPQmpfa1hOQWVBbUJfNk1jN1VsMktPNlJkSldMejhCY2t5MFVkRVh3cUVNaF93UDNXMFBELU1DRDF4MDIyMjFlWWx1amRmQ1FJTklwcVVMSDAxejVqWmxEbkFfaWFQSjBLUnVUU2VLZkEzZXFManBRS0JEMjhsOWhRUXNSRWktQUZJaVdKOEQwUHowdmcyeC1jQUlZLUNibzhqY0Nrb2FGeTRqZWtnWU1HUm9PMzY0cGdhcU92MjRTRUI2Y2owSjZWZjRtaDEyMG5IbTVJNl9mUV9Eb29jTDVmMEpPbWhxTXBzTGJidUhhODhhRkVIZlpzQ1JSa1p1QnJmbFJCQkFDR3lYNlpYQzNINlhsc1U4aXB1OVNhUllQb193dVpwdXN2cDlzZFdvM2ZDeXZzZzM2dVJnSzN1TkJhc2RUOEJCZ1ZVVnREZ1lfRFlBcjR0dm9JRHd6VlFxdlBoSGt2X2JXRExTMFVBSjdaSnRQMVZlZw?oc=5",
+      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -988,13 +1104,13 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "chiayi-county-蔡易餘-2bb044d6c8bb",
+      "id": "chiayi-county-蔡易餘-64c6073f7484",
       "countyId": "chiayi-county",
       "candidateId": "chiayi-county-蔡易餘",
       "candidateName": "蔡易餘",
-      "title": "嘉義縣長政見發表會蔡易餘提四大經濟動能打造黃金十年| 2026九合一選舉 - UDN",
+      "title": "嘉義縣長政見發表會 蔡易餘提四大經濟動能打造黃金十年 - UDN",
       "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zbl9Ccm5EOVV1eU9oWGVpU29WV3l5dnBmRUczVEl5YmpMczk5SzdoVzlNSGp1SVU4emhFZ0Z4VUlHdE9JRDhMNTVSUXl5NFdNSVhDQVVJZUk?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMUDhoandsWE1zMmVWWjhLSHhiekIyWWlJWGt1cm03ZFE2SGpSWUotdmtBNEtCbjRHWWViOUhRdFljLVE3Y0lSVG9raklZN3ZRZ3Rv0gFYQVVfeXFMUEZ4TmpZNGZjcUdIOU1qOGJESU5QWFRkQ2liYkhnUDdWaU1ZMlRpeGFkUWhjQXI2ZHFuajhYSGpxVWJNenk2QTVQQ1JXX21HdVI2cFl4RFZmag?oc=5",
       "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
@@ -1054,14 +1170,14 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "chiayi-county-蔡易餘-70b11854416a",
+      "id": "chiayi-county-蔡易餘-37638b132eba",
       "countyId": "chiayi-county",
       "candidateId": "chiayi-county-蔡易餘",
       "candidateName": "蔡易餘",
-      "title": "陳其邁赴嘉義陪同蔡易餘車掃吳品叡提出警消升級政策| 政治 - 中央社 CNA",
-      "sourceName": "中央社 CNA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnMUVhSGxPeWxMUFBuWmRfWDB0aTgySGhURkFaQ2pKREdLZVhQSkdybjZ0dmFIM2t5bktmRm5IbV9KV3BYc0FLczZhN3FMeEt6WUxOZ2RKWlYxcmxYWDdZ?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "title": "接當選證書 蔡易餘、王美惠承諾兌現政見 - 自由時報",
+      "sourceName": "自由時報",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tVFRvaE94VFVkWHJBUTBDVXkzczlzLW4zWmZKQW1FNFZ4WVY3N0xPUUxoZUkwSHNFWVk0c1NqUnhUd2szZ092SEVzYk1NekNfNERTR2V4bWNJZW0xV0RNZkF1Vm1ZUnNPWUdJ0gFrQVVfeXFMTS1UVG9oT3hUVWRYckFRMENVeTNzOXMtbjNaZkpBbUU0VnhZVjc3TE9RTGhlSTBIc0VZWTRzU2pSeFR3azNnT3ZIRXNiTU16Q180RFNHZXhtY0llbTFXRE1mQXVWbVlSc09ZR0k?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 21:30:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -1127,7 +1243,7 @@
       "title": "九合一選舉》新竹市 高虹安：將推動對手政見 - 自由時報",
       "sourceName": "自由時報",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsWkc2dHJmUDJPUzQyTUdaMnVtekZYWjBWR0F0MEZCejVKaktKa2ZVemg5X0hBcjFINkJqX3hmN3FqbzNYcC1lNm5ndG1RbjM4NzlIYXpwcFZXQnR0MWRlQtIBZkFVX3lxTE1XZk1IYmRMVHNGMlE0MHhzalVyUC05a1JrSTNBbi1tYkhKdUx1LTB2T2JQc2tMWTRjSG5QRHl3Q2wyZ2hHa3RMV0ZVTHdjNnNKRGZLMnYtMmVEQ2ExZ3lqZmR5b2dBQQ?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 21:30:00 GMT",
+      "publishedAt": "Sun, 29 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -1186,6 +1302,17 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
+      "id": "hsinchu-county-徐欣瑩-863b4639dc02",
+      "countyId": "hsinchu-county",
+      "candidateId": "hsinchu-county-徐欣瑩",
+      "candidateName": "徐欣瑩",
+      "title": "徐欣瑩竹檢外絕食4天送醫 鄭朝方拋增班政見減輕跨區通學 - 公視新聞",
+      "sourceName": "公視新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyYThwV01FSjdLbjRKcEJib2Mwd0xoU3BqaHMzWklRdTlGdGxubGhTRXMyQmhHRFNYT3BuQ25SMlZNQ2hhdWtBVjB6NnJHRU0?oc=5",
+      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
       "id": "hsinchu-county-徐欣瑩-598197aec224",
       "countyId": "hsinchu-county",
       "candidateId": "hsinchu-county-徐欣瑩",
@@ -1201,21 +1328,10 @@
       "countyId": "hsinchu-county",
       "candidateId": "hsinchu-county-徐欣瑩",
       "candidateName": "徐欣瑩",
-      "title": "新竹縣長政見發表…鄭朝方推竹北經驗遭徐欣瑩酸「4年空轉」 | 2026九合一選舉 - udn",
-      "sourceName": "udn",
+      "title": "新竹縣長政見發表…鄭朝方推竹北經驗遭徐欣瑩酸「4年空轉」 | 2026九合一選舉 - UDN",
+      "sourceName": "UDN",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wTXIta3pTYV9JeC11Z2t1bXVpZXhTNjJwTFgtV3pYS3VwY3pFM3Q0dThaMkcyVjNVMTIyRC1namcxYi1IUlFzNkczZmdUY01Bak83c2xwY24?oc=5",
       "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "hsinchu-county-朱定瑀-6555139577aa",
-      "countyId": "hsinchu-county",
-      "candidateId": "hsinchu-county-朱定瑀",
-      "candidateName": "朱定瑀",
-      "title": "新竹縣長選舉政見會 朱定瑀出席 (圖) - Yahoo新聞",
-      "sourceName": "Yahoo新聞",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQNXdHM0RWMUtmLWRUNmdxUzlKMzJLUGNrUkpPQVFQR3k0MVpPVTZzTFVsTjg3M0I4U1pvNlhNX1lhdHVNR2F6all2RGtsbWs5empOY1lQbUFBeEJHTUlTT3cyM2EtMWVscGhpaG9PWkZmZU9wdzNMS1p5X3JRMUtFT3UxbDY1ZUdobmxhdkItb2xaOHk3QW9GZnVwX29Qb2lZZGNYd0hvN0IwdjZkd19ELV91WTlNbWREbnp2SHBxb3o5WGxENEM3Y2hGOFZxWWE3T0hiTVNXZ3RUcU5uVVdnem5yY3AzbEFuTWhtd3QwNlkta2Q4R0RoZENhcHNOc3VNdmdvalJkWXdaZw?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -1227,6 +1343,17 @@
       "sourceName": "UDN",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxdk9idDlqRVZkTEdST09GeTVhUWo1Wm1EWnB0end1RjFpMkJ0LVFHY1o0SENjSVlvX3JaZTZGN1pDNHlWMnFnekxyc1p4ZnIwcnNXR05n?oc=5",
       "publishedAt": "Thu, 03 Dec 2026 16:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "hsinchu-county-鄭朝方-863b4639dc02",
+      "countyId": "hsinchu-county",
+      "candidateId": "hsinchu-county-鄭朝方",
+      "candidateName": "鄭朝方",
+      "title": "徐欣瑩竹檢外絕食4天送醫 鄭朝方拋增班政見減輕跨區通學 - 公視新聞",
+      "sourceName": "公視新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyYThwV01FSjdLbjRKcEJib2Mwd0xoU3BqaHMzWklRdTlGdGxubGhTRXMyQmhHRFNYT3BuQ25SMlZNQ2hhdWtBVjB6NnJHRU0?oc=5",
+      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -1245,10 +1372,21 @@
       "countyId": "hsinchu-county",
       "candidateId": "hsinchu-county-鄭朝方",
       "candidateName": "鄭朝方",
-      "title": "新竹縣長政見發表…鄭朝方推竹北經驗遭徐欣瑩酸「4年空轉」 | 2026九合一選舉 - udn",
-      "sourceName": "udn",
+      "title": "新竹縣長政見發表…鄭朝方推竹北經驗遭徐欣瑩酸「4年空轉」 | 2026九合一選舉 - UDN",
+      "sourceName": "UDN",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wTXIta3pTYV9JeC11Z2t1bXVpZXhTNjJwTFgtV3pYS3VwY3pFM3Q0dThaMkcyVjNVMTIyRC1namcxYi1IUlFzNkczZmdUY01Bak83c2xwY24?oc=5",
       "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "hsinchu-county-鄭朝方-1b09a6e63968",
+      "countyId": "hsinchu-county",
+      "candidateId": "hsinchu-county-鄭朝方",
+      "candidateName": "鄭朝方",
+      "title": "首位鄉鎮市長轉任縣長！鄭朝方要做13鄉鎮市後盾 拜會高虹安推動交通 - 經濟日報",
+      "sourceName": "經濟日報",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBod3hicVBpaWxWR3RoM1daMmVOR3EzZUh0cU1qUnpUbDlJLW1DRTZnRHFYMExjQ1JOUGM4WlN3T2VpYUx3LUxzT0ZMV2NFYVVnSloxQ2xfc1l5dTDSAWBBVV95cUxOV0Y2QnZZYkp4R3BEYkVzbW5VOXFFT09sLUJtYkYtOUZKd0F0eEo3YzFYRU9LRklHUEN5YVg0NUhMckpmZzJMU3IydWhwRlY5cWdmb1dlT2JXMFVMdU40aU8?oc=5",
+      "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -1292,7 +1430,7 @@
       "title": "突破花蓮泛藍夾擊 游淑貞從教育者走向縣長 | 政治 - 中央社 CNA",
       "sourceName": "中央社 CNA",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HeWJnOXFsQnhXUDNHUk1KREpnRHZNRE8ydWUtT204UmZjLXZxa2RlQnBBczlORVc3X1VGeHV1TS0xeUhhb1ZRLXBvbjlOSXJMX3VQY2pIMkJiNko3WURr?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 14:58:00 GMT",
+      "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -1351,14 +1489,14 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "kaohsiung-柯志恩-c9f9c36f98d1",
+      "id": "kaohsiung-柯志恩-24d71c6f0102",
       "countyId": "kaohsiung",
       "candidateId": "kaohsiung-柯志恩",
       "candidateName": "柯志恩",
-      "title": "柯志恩上節目聊市政願景強調讓人才留在高雄| 政治 - 中央社 CNA",
-      "sourceName": "中央社 CNA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5Wk5RcGRROUlIc2hlVkM2WVoyZ3ZUUnFyNTI0SktiNE9PbllQMHJ0TlU4ZHZDUTJoN1FIdzV1OTFZUmp2N2xIZzFtaTVKTVViazI2SVFmaWFBdHpaN2Iw?oc=5",
-      "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "title": "高雄市長選舉政見會 柯志恩推「三代共好」政策 賴瑞隆提「大南方計畫」 - Yahoo新聞",
+      "sourceName": "Yahoo新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQelRJcGdKZzVJM3RKSTU4ZnNCNjU4SVRkcENhSDJ2cC1hYjlHbnh6TFRHQzA0a1JFbG85WHMwRHpWcTVxaEFxTTlVS0hpZjRmeUdPQmNqWGZENXpNQlNzM0FSZ29WV0R4Mmd0SXE5Vk1WVm1jX2tDN1VXVUxwM3Y2M1dLTkN6MlhiRS16RFJLR3hKODhJNG1ZdkZmWC12Sm1xLWtGUWpnY2VPeXc2Z1p5bzJNWWQ5bW1HNVJ2SlBMaE1oazNvYzR1OTBINm40SkQyZGpMNlo3d1FRWWdUbnhSa0c3Zng5bmlkcDlkZkJaVDRwellMYWN2M1Z0emxhUXVmdWZjYWhKWk9pNXI1QVgtU1RaYVNhUTlWN01aUDBvT19SOTNrMjA1Q1RQaVZPNEJ2ZGc4elc1QnRoOC1pRTBzY3BIRDMzX1dZRjgzaEk5Rnl2RGVOdUhBR1Z1MzkwWFpaVzg1QzRwQ3B0V3Y4U1M4LXEzOWRRSzBvRUh3LTdGUld6Zk8ta0phNkN6c25uc09RbHVIWUx5UnhaVHlYUGd5LUwtS1QxV1JhdFRGMjk0Zm5XdWl1YWlucWZEbDB5elhJMHdfYmNsSFBKeGFUcERDZk5MdW5Fdw?oc=5",
+      "publishedAt": "Sat, 14 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -1380,6 +1518,17 @@
       "title": "高雄政見會柯志恩提均衡發展 賴瑞隆主張AI帶動傳產發展 - 公視新聞",
       "sourceName": "公視新聞",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hS3g2d1B5WmM2cXBVN0U5X1A4NE9QQlFIdktoNjRjQ1ZFd1FlcHBNZGtFanZHY1JCR2xKZ1hXQU1vTHNSSmJtOWRTRDdpXzQ?oc=5",
+      "publishedAt": "Sat, 14 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "kaohsiung-賴瑞隆-24d71c6f0102",
+      "countyId": "kaohsiung",
+      "candidateId": "kaohsiung-賴瑞隆",
+      "candidateName": "賴瑞隆",
+      "title": "高雄市長選舉政見會 柯志恩推「三代共好」政策 賴瑞隆提「大南方計畫」 - Yahoo新聞",
+      "sourceName": "Yahoo新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQelRJcGdKZzVJM3RKSTU4ZnNCNjU4SVRkcENhSDJ2cC1hYjlHbnh6TFRHQzA0a1JFbG85WHMwRHpWcTVxaEFxTTlVS0hpZjRmeUdPQmNqWGZENXpNQlNzM0FSZ29WV0R4Mmd0SXE5Vk1WVm1jX2tDN1VXVUxwM3Y2M1dLTkN6MlhiRS16RFJLR3hKODhJNG1ZdkZmWC12Sm1xLWtGUWpnY2VPeXc2Z1p5bzJNWWQ5bW1HNVJ2SlBMaE1oazNvYzR1OTBINm40SkQyZGpMNlo3d1FRWWdUbnhSa0c3Zng5bmlkcDlkZkJaVDRwellMYWN2M1Z0emxhUXVmdWZjYWhKWk9pNXI1QVgtU1RaYVNhUTlWN01aUDBvT19SOTNrMjA1Q1RQaVZPNEJ2ZGc4elc1QnRoOC1pRTBzY3BIRDMzX1dZRjgzaEk5Rnl2RGVOdUhBR1Z1MzkwWFpaVzg1QzRwQ3B0V3Y4U1M4LXEzOWRRSzBvRUh3LTdGUld6Zk8ta0phNkN6c25uc09RbHVIWUx5UnhaVHlYUGd5LUwtS1QxV1JhdFRGMjk0Zm5XdWl1YWlucWZEbDB5elhJMHdfYmNsSFBKeGFUcERDZk5MdW5Fdw?oc=5",
       "publishedAt": "Sat, 14 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
@@ -1406,6 +1555,17 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
+      "id": "keelung-童子瑋-5080b65ecfbe",
+      "countyId": "keelung",
+      "candidateId": "keelung-童子瑋",
+      "candidateName": "童子瑋",
+      "title": "【基隆市長政見會】謝國樑猛攻論文抄襲 童子瑋批施政跳票亂花公帑 | 上報 - LINE TODAY",
+      "sourceName": "LINE TODAY",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MdlhjQkhFVHZCSjljbkw4RWFzeHBxajhITTVwelhNSjRlNWVMMVl4dGpBSHBFRHlrTkRMZ200ZGJvdVRIVlB5VjhqNXF1LXhHRDgtc0J3?oc=5",
+      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
       "id": "keelung-童子瑋-1b78691027b0",
       "countyId": "keelung",
       "candidateId": "keelung-童子瑋",
@@ -1425,17 +1585,6 @@
       "sourceName": "經濟日報",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tcWJRSTBscUVQUzJwd0FGRTRNQ0VnREFXRXFkcWsyOGxRNk5sR2FtLUkyakV5LXYzNEVkODY4eTdmZTVqWnZZZ014clk3OWdZRE85VVBpRzNaRUXSAWBBVV95cUxOcmpMZnlPaTUzOEl3TjNvclFnOVgyZTlBc1B5S1EwT29IcGdJWXlPZzJSM21HQ2htcTRVZ29nN1lxanBMMWVxaV91Yk8xaWNIcDdHdGZMOEUxajRUanRsOUQ?oc=5",
       "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "keelung-童子瑋-0e9e89a447fa",
-      "countyId": "keelung",
-      "candidateId": "keelung-童子瑋",
-      "candidateName": "童子瑋",
-      "title": "基隆市長公辦政見會 謝國樑轟童論文抄襲 童反擊「你的市長童子瑋」 - 華視新聞網",
-      "sourceName": "華視新聞網",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE16WEY4ajJaemcxQzZackFhOW9WVjMwN0Z6U1FISl9aUnRiWXJiV0NNbUgxYjRGVWlxSlpQX0g3dWRsUHpiM2dadVpuS1MyX2YwWW9hNnM2c1c1dWFac0VSdHZ1cTB1SjhPU29EMUpwcmZ5dw?oc=5",
-      "publishedAt": "Tue, 24 Nov 2026 02:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -1461,14 +1610,14 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "keelung-童子瑋-17e9af312b50",
+      "id": "keelung-童子瑋-284d808efe57",
       "countyId": "keelung",
       "candidateId": "keelung-童子瑋",
       "candidateName": "童子瑋",
-      "title": "基隆市長辯論 童子瑋：交通是市民共同煩惱、放在政見第1位 | 2026九合一選舉 - UDN",
-      "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yWEU1NzJDSDJrNlF1dzBoY2pSVmNWckJWZm5wUkx5RWRkM0NYMHpJTmlzYlI3Ylg1WEk1N0JRbFRYQWY0bjlzZEtUV05uYXYxTEEtY1g5eWc?oc=5",
-      "publishedAt": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "title": "基隆市長政見發表會 謝國樑轟童子瑋：論文涉抄襲不說明攸關誠信 - 中天新聞網",
+      "sourceName": "中天新聞網",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sOW1GR2FRM1hzQzNiVXQyaWFrQzJjZ2Z1MVJ2VjN1T3hBc3JoUDQ5aVhaOWxJdXY1dmJqWnhLb2VoRjFPV0JIWkd5eWViQkdIZGNF?oc=5",
+      "publishedAt": "Mon, 23 Nov 2026 14:21:18 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -1494,14 +1643,25 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "keelung-童子瑋-3a20cc281c41",
+      "id": "keelung-童子瑋-c6e0e10b3d92",
       "countyId": "keelung",
       "candidateId": "keelung-童子瑋",
       "candidateName": "童子瑋",
-      "title": "基隆市長選舉政見會 謝國樑和童子瑋再交鋒 - 大紀元",
-      "sourceName": "大紀元",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WZ1A0WGY1Y19zNU5vS3pwQTZnVU9MTFRUVTVHQTdldUlXQk1iaUlpWldvQ0E5QlJuMzVraXl0dzNfOUZUUk03VGRSV2Fwd3dGanJpMno1MjJ1T3EyYk5ZZzdn0gFnQVVfeXFMUG9hbUJxQTlIZWM2SmVoZDVIVnFDVVlYYkdlSWgtYnpzeUE2Y3RSUUVOVEVBZ0pvV19TVWE4Q0NTZlJvM0wtWXItS09YY0hkMU5fWnFHLUVDRkpqYnFYYTJPWElUSy15VQ?oc=5",
-      "publishedAt": "Mon, 23 Nov 2026 13:43:00 GMT",
+      "title": "基隆市長選舉辯論謝國樑講政績、童子瑋提改善交通| 地方 - 中央社 CNA",
+      "sourceName": "中央社 CNA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Wa0pOQ3lxdHliSlM5OEUta3JORXlTMmtzcndySVBNUUUtMVRETnJfWm5aVlJsOWEtYmRRMjF0S01pMnhwcDIyQ0s2ZHQ1SHFBQVg5NEk1WklSY05wN0cw?oc=5",
+      "publishedAt": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "keelung-童子瑋-3f6697c5ef6f",
+      "countyId": "keelung",
+      "candidateId": "keelung-童子瑋",
+      "candidateName": "童子瑋",
+      "title": "基隆政見交鋒…謝國樑拋產業發展 童子瑋批朝令夕改 - UDN",
+      "sourceName": "UDN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sREVBZnJmUjBfQ2g0ODB2SkZGUFVDNDR2bXZzMTlGcHJvR2pIOEFZcy1JM1hSVENIWEJmR2xhZ3dzMVhwQno4WG54dHduX3luZVRz0gFYQVVfeXFMUGVyMlFFVzFyd2J3eVE0WTQ5QndLMEJRVENYN3N3QUp6YVBzbU11dmUxY2Zyc25jb1JicXh6amdzN1lpZkRaQm5zLS1QVGktYVM0UkVWaXJlNg?oc=5",
+      "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -1520,9 +1680,20 @@
       "countyId": "keelung",
       "candidateId": "keelung-童子瑋",
       "candidateName": "童子瑋",
-      "title": "酸度爆表…童子瑋政見會列舉謝國樑任內12件事向市民承諾他不會做| 2026九合一選舉 - udn",
-      "sourceName": "udn",
+      "title": "酸度爆表…童子瑋政見會列舉謝國樑任內12件事向市民承諾他不會做| 2026九合一選舉 - UDN",
+      "sourceName": "UDN",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xLWZBRWxNdm44VU80MHdCOWtLd0pYeWJXc2N0SXU5SzJfbDFlQWd1TlA0d3piSDZreWl6YWZLYWtsOFV3S3I3Rlk0S2ZkVElDY0Q4Nk91UHc?oc=5",
+      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "keelung-謝國樑-5080b65ecfbe",
+      "countyId": "keelung",
+      "candidateId": "keelung-謝國樑",
+      "candidateName": "謝國樑",
+      "title": "【基隆市長政見會】謝國樑猛攻論文抄襲 童子瑋批施政跳票亂花公帑 | 上報 - LINE TODAY",
+      "sourceName": "LINE TODAY",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MdlhjQkhFVHZCSjljbkw4RWFzeHBxajhITTVwelhNSjRlNWVMMVl4dGpBSHBFRHlrTkRMZ200ZGJvdVRIVlB5VjhqNXF1LXhHRDgtc0J3?oc=5",
       "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
@@ -1535,17 +1706,6 @@
       "sourceName": "經濟日報",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tcWJRSTBscUVQUzJwd0FGRTRNQ0VnREFXRXFkcWsyOGxRNk5sR2FtLUkyakV5LXYzNEVkODY4eTdmZTVqWnZZZ014clk3OWdZRE85VVBpRzNaRUXSAWBBVV95cUxOcmpMZnlPaTUzOEl3TjNvclFnOVgyZTlBc1B5S1EwT29IcGdJWXlPZzJSM21HQ2htcTRVZ29nN1lxanBMMWVxaV91Yk8xaWNIcDdHdGZMOEUxajRUanRsOUQ?oc=5",
       "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "keelung-謝國樑-0e9e89a447fa",
-      "countyId": "keelung",
-      "candidateId": "keelung-謝國樑",
-      "candidateName": "謝國樑",
-      "title": "基隆市長公辦政見會 謝國樑轟童論文抄襲 童反擊「你的市長童子瑋」 - 華視新聞網",
-      "sourceName": "華視新聞網",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE16WEY4ajJaemcxQzZackFhOW9WVjMwN0Z6U1FISl9aUnRiWXJiV0NNbUgxYjRGVWlxSlpQX0g3dWRsUHpiM2dadVpuS1MyX2YwWW9hNnM2c1c1dWFac0VSdHZ1cTB1SjhPU29EMUpwcmZ5dw?oc=5",
-      "publishedAt": "Tue, 24 Nov 2026 02:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -1571,6 +1731,17 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
+      "id": "keelung-謝國樑-284d808efe57",
+      "countyId": "keelung",
+      "candidateId": "keelung-謝國樑",
+      "candidateName": "謝國樑",
+      "title": "基隆市長政見發表會 謝國樑轟童子瑋：論文涉抄襲不說明攸關誠信 - 中天新聞網",
+      "sourceName": "中天新聞網",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sOW1GR2FRM1hzQzNiVXQyaWFrQzJjZ2Z1MVJ2VjN1T3hBc3JoUDQ5aVhaOWxJdXY1dmJqWnhLb2VoRjFPV0JIWkd5eWViQkdIZGNF?oc=5",
+      "publishedAt": "Mon, 23 Nov 2026 14:21:18 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
       "id": "keelung-謝國樑-82b6bc5b02f2",
       "countyId": "keelung",
       "candidateId": "keelung-謝國樑",
@@ -1593,14 +1764,25 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "keelung-謝國樑-3a20cc281c41",
+      "id": "keelung-謝國樑-c6e0e10b3d92",
       "countyId": "keelung",
       "candidateId": "keelung-謝國樑",
       "candidateName": "謝國樑",
-      "title": "基隆市長選舉政見會 謝國樑和童子瑋再交鋒 - 大紀元",
-      "sourceName": "大紀元",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WZ1A0WGY1Y19zNU5vS3pwQTZnVU9MTFRUVTVHQTdldUlXQk1iaUlpWldvQ0E5QlJuMzVraXl0dzNfOUZUUk03VGRSV2Fwd3dGanJpMno1MjJ1T3EyYk5ZZzdn0gFnQVVfeXFMUG9hbUJxQTlIZWM2SmVoZDVIVnFDVVlYYkdlSWgtYnpzeUE2Y3RSUUVOVEVBZ0pvV19TVWE4Q0NTZlJvM0wtWXItS09YY0hkMU5fWnFHLUVDRkpqYnFYYTJPWElUSy15VQ?oc=5",
-      "publishedAt": "Mon, 23 Nov 2026 13:43:00 GMT",
+      "title": "基隆市長選舉辯論謝國樑講政績、童子瑋提改善交通| 地方 - 中央社 CNA",
+      "sourceName": "中央社 CNA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Wa0pOQ3lxdHliSlM5OEUta3JORXlTMmtzcndySVBNUUUtMVRETnJfWm5aVlJsOWEtYmRRMjF0S01pMnhwcDIyQ0s2ZHQ1SHFBQVg5NEk1WklSY05wN0cw?oc=5",
+      "publishedAt": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "keelung-謝國樑-3f6697c5ef6f",
+      "countyId": "keelung",
+      "candidateId": "keelung-謝國樑",
+      "candidateName": "謝國樑",
+      "title": "基隆政見交鋒…謝國樑拋產業發展 童子瑋批朝令夕改 - UDN",
+      "sourceName": "UDN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sREVBZnJmUjBfQ2g0ODB2SkZGUFVDNDR2bXZzMTlGcHJvR2pIOEFZcy1JM1hSVENIWEJmR2xhZ3dzMVhwQno4WG54dHduX3luZVRz0gFYQVVfeXFMUGVyMlFFVzFyd2J3eVE0WTQ5QndLMEJRVENYN3N3QUp6YVBzbU11dmUxY2Zyc25jb1JicXh6amdzN1lpZkRaQm5zLS1QVGktYVM0UkVWaXJlNg?oc=5",
+      "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -1630,8 +1812,8 @@
       "countyId": "keelung",
       "candidateId": "keelung-謝國樑",
       "candidateName": "謝國樑",
-      "title": "酸度爆表…童子瑋政見會列舉謝國樑任內12件事向市民承諾他不會做| 2026九合一選舉 - udn",
-      "sourceName": "udn",
+      "title": "酸度爆表…童子瑋政見會列舉謝國樑任內12件事向市民承諾他不會做| 2026九合一選舉 - UDN",
+      "sourceName": "UDN",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xLWZBRWxNdm44VU80MHdCOWtLd0pYeWJXc2N0SXU5SzJfbDFlQWd1TlA0d3piSDZreWl6YWZLYWtsOFV3S3I3Rlk0S2ZkVElDY0Q4Nk91UHc?oc=5",
       "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
@@ -1644,17 +1826,6 @@
       "title": "張國威政見發表會丟震撼彈 舉牌支持另一金門縣長候選人李文良 - 中時新聞網",
       "sourceName": "中時新聞網",
       "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11c0ZMQU15Q0M1bW9qenNrZXBxZGZtVTZ3YXNGNTVvTmlSZjhhLU45WnUxZTV1bVVqd1IyQk1zRVYyTkVhOFJVQTdERmp0SllQa1Y0YTFjZVQ3OWJJc2tMeHBPbEVRSHdvTUUzQ2J3?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "kinmen-張國威-09a9a3d674f2",
-      "countyId": "kinmen",
-      "candidateId": "kinmen-張國威",
-      "candidateName": "張國威",
-      "title": "影｜金門縣長政見會爆選情變化！張國威宣布挺李文良 陳玉珍回擊 - 金門GO資訊網",
-      "sourceName": "金門GO資訊網",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSEFwbWpjYi04bEhHRVJNOFF0eFBxbWZjUlhlb190RURRSDdRbzB4NW9YWW1FR2FxbS1lWGFhQ2piY29lcGg0Ykphemo2T2lWaW1TUTVMZVFScWtCVVJIbWNUa2Vxc0FqQTlfRU5YaUVoYTd2VTdoVkgtUlZ5MVVuNlNBWjF1ejB2Q2NvMEwzc0YwYVR3dE5yZWxycVloTU5pYTFFN0RGZnpza2d1U0MyNmN1NA?oc=5",
       "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
@@ -1692,28 +1863,6 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "kinmen-李文良-09a9a3d674f2",
-      "countyId": "kinmen",
-      "candidateId": "kinmen-李文良",
-      "candidateName": "李文良",
-      "title": "影｜金門縣長政見會爆選情變化！張國威宣布挺李文良 陳玉珍回擊 - 金門GO資訊網",
-      "sourceName": "金門GO資訊網",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSEFwbWpjYi04bEhHRVJNOFF0eFBxbWZjUlhlb190RURRSDdRbzB4NW9YWW1FR2FxbS1lWGFhQ2piY29lcGg0Ykphemo2T2lWaW1TUTVMZVFScWtCVVJIbWNUa2Vxc0FqQTlfRU5YaUVoYTd2VTdoVkgtUlZ5MVVuNlNBWjF1ejB2Q2NvMEwzc0YwYVR3dE5yZWxycVloTU5pYTFFN0RGZnpza2d1U0MyNmN1NA?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "kinmen-李文良-6f68247b0d68",
-      "countyId": "kinmen",
-      "candidateId": "kinmen-李文良",
-      "candidateName": "李文良",
-      "title": "金門縣長政見會爆震撼彈！無黨籍候選人喊話：力挺2號李文良 - ETtoday新聞雲",
-      "sourceName": "ETtoday新聞雲",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FTUxRMHZrYkwzS3pGeWNpZUUtX2VtcEUtcWRBTWdEbFliY0tMdEU2dzVjOTF3TTJndEx0amJnM2gxZ1Y4TUhwZmdBYXBfSzR0ODNHRHNLQnpHcjQ2aVHSAUtBVV95cUxNMjdheEo0M1hEdDhkWlNXamVYOVpCYnB3cm1tV0hnaFAwUkpSdm9oQ0tSZHdEa3dIaTZMU1lLYkVpNGhKRkhPQTR5a1U?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
       "id": "kinmen-李文良-fefad7ee0dc0",
       "countyId": "kinmen",
       "candidateId": "kinmen-李文良",
@@ -1732,17 +1881,6 @@
       "title": "震撼彈！金門縣長選舉政見會 張國威舉牌改挺李文良喊團結 - UDN",
       "sourceName": "UDN",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kc2Z6aDRXMmVWX250Ml9wM2wxOXBueUxmclZ4UlhGQ0VOYkNpRGs1S1MzWlVrUVgwX3Fsa2JKOVNhUHBMVFREdmVmU2hoQ0h5Y0F30gFYQVVfeXFMTzdoa2hhTjVCWGp3NnZOZ2tHaUVvb3B3bk00QUFwSDRObGwwd1NCZDcxOVRhSzRBVjFyWjlSUkZtSnE4ZDV4YUZyNHlfWGx4RU9IS24wZVlMdA?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "kinmen-陳玉珍-09a9a3d674f2",
-      "countyId": "kinmen",
-      "candidateId": "kinmen-陳玉珍",
-      "candidateName": "陳玉珍",
-      "title": "影｜金門縣長政見會爆選情變化！張國威宣布挺李文良 陳玉珍回擊 - 金門GO資訊網",
-      "sourceName": "金門GO資訊網",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSEFwbWpjYi04bEhHRVJNOFF0eFBxbWZjUlhlb190RURRSDdRbzB4NW9YWW1FR2FxbS1lWGFhQ2piY29lcGg0Ykphemo2T2lWaW1TUTVMZVFScWtCVVJIbWNUa2Vxc0FqQTlfRU5YaUVoYTd2VTdoVkgtUlZ5MVVuNlNBWjF1ejB2Q2NvMEwzc0YwYVR3dE5yZWxycVloTU5pYTFFN0RGZnpza2d1U0MyNmN1NA?oc=5",
       "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
@@ -1798,7 +1936,7 @@
       "title": "大選快評／王忠銘再次擊敗曹爾元 地方組織助攻 民生政策奏效 - 經濟日報",
       "sourceName": "經濟日報",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GWkx3Y0tKbVhteWJJdU90aFdYeDgxazUtQXIyX3lXNUE1ZjFlR0xUZG90d3kxS0owMU1RUGVSR1A3bGRmS3BocVNxMFgzS0RDeHoyNU43YVNoNFXSAWBBVV95cUxQcE9vV1BlQ0VoM0hwTjJDR29HZkpGQ2JnMXpSVkpOc3pGZnpmQ0NMVlJwdHNEbFFQTlE3bF9hamJTMDN2c0Uwd0N1enMxcEtMa0hPcThGQU1FM0xBcFlsZHI?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 09:53:21 GMT",
+      "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -1853,7 +1991,7 @@
       "title": "大選快評／王忠銘再次擊敗曹爾元 地方組織助攻 民生政策奏效 - 經濟日報",
       "sourceName": "經濟日報",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GWkx3Y0tKbVhteWJJdU90aFdYeDgxazUtQXIyX3lXNUE1ZjFlR0xUZG90d3kxS0owMU1RUGVSR1A3bGRmS3BocVNxMFgzS0RDeHoyNU43YVNoNFXSAWBBVV95cUxQcE9vV1BlQ0VoM0hwTjJDR29HZkpGQ2JnMXpSVkpOc3pGZnpmQ0NMVlJwdHNEbFFQTlE3bF9hamJTMDN2c0Uwd0N1enMxcEtMa0hPcThGQU1FM0xBcFlsZHI?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 09:53:21 GMT",
+      "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -1941,7 +2079,7 @@
       "title": "苗栗縣長選舉政見會 陳品安、鍾東錦握手合影 (圖) - Yahoo新聞",
       "sourceName": "Yahoo新聞",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQQWI4NmVQNk85ejlNOWJsQXFBWWRWNzBTRmNaZzlBN1l2THRFS3g0clh6ekI0Y0dFZHk2eWg0MWlMNVB0dTJTTTYxWUtlU0dZNG16b0tFTTJuck9sa3dyUlVyQmxiUFRNSHphdk1tdjNaSXZSeENfWm55dzFuZDh0T1lVWmctUk9pSk52ZWVhYlhpRi1fSUdWSHNReTZnY1NpVVQyOXY0bkpDSXdOY2Z3M0NVaktCOWZWWTdWdVMwTkNqWlpiQUdkOVZhVHUwNWF3TkExVVF1MVZ1QXkzVkZUbmQ1dEVhVkdWYXhJQnZnUVVNbFd6NFFHN3JvTV85REd3eTYwTGNtTXZVN2ZtUzVSb1ZvVnJ3RmNxNUd0aHYtMWpqUEZYN214THE0YW83Z3JSQjNFNkdvbjJJRjZrUWV2clRGeG5mLTg?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -1975,17 +2113,6 @@
       "sourceName": "LINE TODAY",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TVjJ4ZXRYZE9aRTN2LTU0aENzOGx6ckRPV3Rad0thdU5FTG16eldSOFFGUlFYUHA2aWt0aGkwTXpDeDJHREJDRWZvRnJiU29pckltZkFn?oc=5",
       "publishedAt": "Sat, 28 Nov 2026 11:21:55 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "miaoli-鍾東錦-b632d5eb139c",
-      "countyId": "miaoli",
-      "candidateId": "miaoli-鍾東錦",
-      "candidateName": "鍾東錦",
-      "title": "苗栗縣長首場電視公辦政見會！ 陳品安要求鍾東錦說明「這四爭議」 - Newtalk新聞",
-      "sourceName": "Newtalk新聞",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WdkZhMm1RU3d2RHJGOXI3ZmZ6bkEzY3pfTTZMX3JqNm5tMjFTQkNhM25QU2RJUU9VVWhXRGxkYzgtQl9YMWhxWUF1YUlkTmxaZzhCLXJhdlJzODQ?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -2040,7 +2167,7 @@
       "title": "苗栗縣長選舉政見會 陳品安、鍾東錦握手合影 (圖) - Yahoo新聞",
       "sourceName": "Yahoo新聞",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQQWI4NmVQNk85ejlNOWJsQXFBWWRWNzBTRmNaZzlBN1l2THRFS3g0clh6ekI0Y0dFZHk2eWg0MWlMNVB0dTJTTTYxWUtlU0dZNG16b0tFTTJuck9sa3dyUlVyQmxiUFRNSHphdk1tdjNaSXZSeENfWm55dzFuZDh0T1lVWmctUk9pSk52ZWVhYlhpRi1fSUdWSHNReTZnY1NpVVQyOXY0bkpDSXdOY2Z3M0NVaktCOWZWWTdWdVMwTkNqWlpiQUdkOVZhVHUwNWF3TkExVVF1MVZ1QXkzVkZUbmQ1dEVhVkdWYXhJQnZnUVVNbFd6NFFHN3JvTV85REd3eTYwTGNtTXZVN2ZtUzVSb1ZvVnJ3RmNxNUd0aHYtMWpqUEZYN214THE0YW83Z3JSQjNFNkdvbjJJRjZrUWV2clRGeG5mLTg?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -2051,17 +2178,6 @@
       "title": "苗栗縣長選舉政見會陳品安談社福升級、鍾東錦喊務實均衡| 政治 - 中央社 CNA",
       "sourceName": "中央社 CNA",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zUWpmR182T1R0V2ItTFVSRDNScUlEVHVHUDFyOGdXN2dfNllucU5wU1pwMjlILW9YNHRNei14bndpYl9rVFMySkVmLTV3djhDSWM0YXhvRmdkT0dEOFlv?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "miaoli-陳品安-b632d5eb139c",
-      "countyId": "miaoli",
-      "candidateId": "miaoli-陳品安",
-      "candidateName": "陳品安",
-      "title": "苗栗縣長首場電視公辦政見會！ 陳品安要求鍾東錦說明「這四爭議」 - Newtalk新聞",
-      "sourceName": "Newtalk新聞",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WdkZhMm1RU3d2RHJGOXI3ZmZ6bkEzY3pfTTZMX3JqNm5tMjFTQkNhM25QU2RJUU9VVWhXRGxkYzgtQl9YMWhxWUF1YUlkTmxaZzhCLXJhdlJzODQ?oc=5",
       "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
@@ -2099,6 +2215,17 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
+      "id": "nantou-温世政-cd0db9d45138",
+      "countyId": "nantou",
+      "candidateId": "nantou-温世政",
+      "candidateName": "温世政",
+      "title": "縣長選舉補助款餘數全捐 温世政籌設「南投政策研究中心」 - Yahoo新聞",
+      "sourceName": "Yahoo新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOYkRCT281Y18wM29Ual91SC1LSkNYWjVqRU5qRk5BZlFCTDRBSkg3VE96TVdOSkpKUWVaVGRjSW10SUJsZkQ0TUtCcHBqZ2tSQ2FDeGdjUERBZWdOTzFVaWZWRGt2VWdGRFVxWTAybDNXa09JWDVxR05lN012bklMM1Y4SEk4dDBLY1ZrSVI3ZF9QdnVaSkpsVHU4cU5rTGlKTkg0OWNMZVRPamhQdnQ3NlpVOW00Z3JKSnBjeTNGU0lBdGF3NXllQTNFX01qdldmYmI4X3gzd2RLa25KMWNmUmZIY2g0UWhQakFESl9SRjZDXy1aR3AyaEtyQ0JMVk5zeTY0S1FmVFhjazloeEpGWmt4WFJWYV9TWjM3cGJHNlNlREtDQ1U1T3ZVQmVNN0dCcHBIWFdiWWNJWWY0YmNySURqNGpEdGlNajlvcGRBaEx6S2QyNDFvYTJ4ZkFxLW9jWVJfVTFuWVE0eHd4WjNJQW5TU2lIQQ?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 02:04:24 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
       "id": "nantou-温世政-f22c86cb6f8c",
       "countyId": "nantou",
       "candidateId": "nantou-温世政",
@@ -2110,13 +2237,13 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "nantou-温世政-b48fff8ac26c",
+      "id": "nantou-温世政-71d3a143f2f3",
       "countyId": "nantou",
       "candidateId": "nantou-温世政",
       "candidateName": "温世政",
-      "title": "許淑華政見會為垃圾山開轟 温世政用數字反擊：這仗很艱難 - UDN",
-      "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcm9DWHFhUG81WlY2VWFMTGk2SUlTamlRR2N3dHV3eFZkQ0NKZ1ZiOVVGVS13dGZ4bUlCREloZHhZTFJUYlRYVmE1ckpyRTdaYVVz0gFYQVVfeXFMUE5ibEN1bzJSMW1SSnZSUHVGcEJtR0N4Zzl1dUdhbWVUZmFDVzJpekhKRmxNaEpUZnRfdHd1aUJqVktfaXU5T0lSQlh1OFo5RW9PYU5keWl2dA?oc=5",
+      "title": "許淑華政見會為垃圾山開轟温世政 他用數字反擊坦言：這仗很艱難 - 經濟日報",
+      "sourceName": "經濟日報",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIMWxWa1kyM0lmUFNNdVZ6cEhIWm43blRJTXhfd1FyMm0zLUY5YjJzb3R6SzNJQVFIUUMyeUdxZ05HZGNwSWtfNkNVc0JlaXBfOExfcnhJUHJHT2fSAWBBVV95cUxPYXg1d0gxaVRjOUNnNExrVUR4QThXR0wxQ0ZoWmtKcVcxVjQ3NWx2bjl6QWFndXl5SnhjODdzeXIzRWhEOWFpSlhkM1JISWUtTndVcGFRb1ZnVzBwcjJneF8?oc=5",
       "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
@@ -2176,13 +2303,13 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "nantou-許淑華-b48fff8ac26c",
+      "id": "nantou-許淑華-71d3a143f2f3",
       "countyId": "nantou",
       "candidateId": "nantou-許淑華",
       "candidateName": "許淑華",
-      "title": "許淑華政見會為垃圾山開轟 温世政用數字反擊：這仗很艱難 - UDN",
-      "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcm9DWHFhUG81WlY2VWFMTGk2SUlTamlRR2N3dHV3eFZkQ0NKZ1ZiOVVGVS13dGZ4bUlCREloZHhZTFJUYlRYVmE1ckpyRTdaYVVz0gFYQVVfeXFMUE5ibEN1bzJSMW1SSnZSUHVGcEJtR0N4Zzl1dUdhbWVUZmFDVzJpekhKRmxNaEpUZnRfdHd1aUJqVktfaXU5T0lSQlh1OFo5RW9PYU5keWl2dA?oc=5",
+      "title": "許淑華政見會為垃圾山開轟温世政 他用數字反擊坦言：這仗很艱難 - 經濟日報",
+      "sourceName": "經濟日報",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIMWxWa1kyM0lmUFNNdVZ6cEhIWm43blRJTXhfd1FyMm0zLUY5YjJzb3R6SzNJQVFIUUMyeUdxZ05HZGNwSWtfNkNVc0JlaXBfOExfcnhJUHJHT2fSAWBBVV95cUxPYXg1d0gxaVRjOUNnNExrVUR4QThXR0wxQ0ZoWmtKcVcxVjQ3NWx2bjl6QWFndXl5SnhjODdzeXIzRWhEOWFpSlhkM1JISWUtTndVcGFRb1ZnVzBwcjJneF8?oc=5",
       "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
@@ -2227,7 +2354,7 @@
       "title": "2026新北市長當選結果／靠口碑不靠口號！李四川鐵槌拚建設從最強副手走向新北市長| 2026九合一選舉 - UDN",
       "sourceName": "UDN",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYMEVSZFFtUkQ5aDdmQnpYOEdlRHdCbEZjM2NJYU9QREw3bDl6bVhhVV9OLUVVVUhXOGdEWE0zMDFOeWl1ZmdBRGJ2NEd0My1fQTI5WEJPOVo?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 14:11:32 GMT",
+      "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -2260,7 +2387,7 @@
       "title": "李四川勝選與蘇巧慧通電話允採納好政見 侯友宜喊話：選舉是一時的 - 經濟日報",
       "sourceName": "經濟日報",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ya1lVYjRxUW0zQmhhc01MaFRlZTBHYjBFc0c5bEoxQ2hsOXRuWjBLRHBxYmgydGxYME5vWFMwSkNzQmN4TXY3SVRLSFVaeTRfSTMySXRFcTJLU2fSAWBBVV95cUxPY3VLMmJ4NjNHdkdnaEtJNlkyRFNRcms2VHU0MGhWaGFMeEE1T3ptMi1HVndyNi1MRU1WVUJSS1duYXpLWEllUGVoVlZMZWdpVXRFcUg3dks1c3VvTEs0VGk?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 13:47:38 GMT",
+      "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -2326,7 +2453,7 @@
       "title": "李四川勝選與蘇巧慧通電話允採納好政見 侯友宜喊話：選舉是一時的 - 經濟日報",
       "sourceName": "經濟日報",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ya1lVYjRxUW0zQmhhc01MaFRlZTBHYjBFc0c5bEoxQ2hsOXRuWjBLRHBxYmgydGxYME5vWFMwSkNzQmN4TXY3SVRLSFVaeTRfSTMySXRFcTJLU2fSAWBBVV95cUxPY3VLMmJ4NjNHdkdnaEtJNlkyRFNRcms2VHU0MGhWaGFMeEE1T3ptMi1HVndyNi1MRU1WVUJSS1duYXpLWEllUGVoVlZMZWdpVXRFcUg3dks1c3VvTEs0VGk?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 13:47:38 GMT",
+      "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -2385,6 +2512,17 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
+      "id": "penghu-陳振中-a46f17929e67",
+      "countyId": "penghu",
+      "candidateId": "penghu-陳振中",
+      "candidateName": "陳振中",
+      "title": "國民黨澎湖縣長候選人陳振中給縣府員工公開信 談升遷3原則提升福利 | 選舉 | 要聞 - 經濟日報",
+      "sourceName": "經濟日報",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kb1ZBcjVKVmVnZFdOdlMtSWQwSi1OUFlCS1U0c2owUldUWk9PYVlISTJyVXRnYV9BcXk5eDlGYWczYWJQV2ZTRi1pNW1VYUZmaEEtOUg5LUtFdXM?oc=5",
+      "publishedAt": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
       "id": "penghu-陳振中-09526c3f931e",
       "countyId": "penghu",
       "candidateId": "penghu-陳振中",
@@ -2393,6 +2531,17 @@
       "sourceName": "華視新聞網",
       "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Pcm10eGZxNi1NMXhoY2E0d3BNRHp4TlBhYkRueUxRV0ZqVlQ3SGtGWDBPWkF3OTJDTzdjaHB0cjhwU1hSeENwVkwyTFYyaEhSVjJxVXlGQXZqQkVRVXFNc196Zjl3VXFCdnlRZmhB?oc=5",
       "publishedAt": "Sun, 29 Nov 2026 04:33:43 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "penghu-陳振中-fc7d40a1d94b",
+      "countyId": "penghu",
+      "candidateId": "penghu-陳振中",
+      "candidateName": "陳振中",
+      "title": "陳振中提澎湖友善寵物政策 落實5措施 - 自由時報",
+      "sourceName": "自由時報",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xSFBvWVN2aUJibWxOdkJqcjNfN3JWQmdjUXRXR19rUHgtYnBCN3dxaUVqZ3YxQjNHR2FIYlpWR1pMSGpfeThSLVlUdFY0MzlOQXJvUHA3Nkw0N0Y2b0N6TW1RVDh4X2hZa3fSAW9BVV95cUxPVGZJbDBKczgyUFZyNGM4VFh4X0Z6cjZBSGs2cjd6M1p0ZXdmNVZXUjVDTHJuSzE3Vk5GamYzdWNzVDZ2bzJhNGpiOUYwdmVHeXdBaGZocGVwaThRaEZDZDJNaFR4UFg3SzFIdkR0ZGc?oc=5",
+      "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -2517,25 +2666,14 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "taichung-何欣純-4a62e01a45f5",
+      "id": "taichung-何欣純-b78c1031ed20",
       "countyId": "taichung",
       "candidateId": "taichung-何欣純",
       "candidateName": "何欣純",
-      "title": "何欣純政見為「普發現金」，至於金額多少，她選前選後受訪均稱會視市府財政狀況而定｜2026 選舉工具箱 - 台灣事實查核中心",
+      "title": "何欣純政見為「普發現金」，至於金額多少，她選前選後受訪均稱會視市府財政狀況而定 - 台灣事實查核中心",
       "sourceName": "台灣事實查核中心",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNERDa0xPdGtxM0JnMjAyRVJBU1ZGaDRkZVJUQ0hVdlFWOVJaZUc1a0staFVnQjhMTDVEbnNqQllNeks4eVBYamhnOFZNdjNKRlBhLWlLSWVEQy1uY3VxbnptN3pfS3IwM1V5VDE5cXE1SXVydEtuajNxSnZLellrV1NaeDNEQXdSNzdLb1J0SnYwLVU?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 04:57:56 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "taichung-何欣純-a1965bcef880",
-      "countyId": "taichung",
-      "candidateId": "taichung-何欣純",
-      "candidateName": "何欣純",
-      "title": "台中市長政見會17日登場江啟臣閉關、何欣純行程空檔備戰| 政治 - 中央社 CNA",
-      "sourceName": "中央社 CNA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kaFBqanZtVVNLTkVWN3NFaXNMRGRlQnZUbnVKQ2VuYnAtWm92UElCMXl2czFja1JXNkg2UlUycHMyWXdjeERZdlJxUHMtcU9kNE5fVldKcmowRFlHWDZB?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObFliYnhmQnZrbG1fVGJYNUxFcmdEM2I5d2hfeVN0WE9BMnhwMzlLcm13dWlhWmFfd2s4YS1NcWFuVXpkSmNKR2dVZjBfMFFKWEwyTlRuR0ZBZ3VBeEt4VGlJcFpXRm42RUdqTU9mVGx0T3dBWGx4MEU0SUtLTEN3YXNpaTZTRC1pSERjMVA0RkF4QQ?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 04:06:50 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -2594,17 +2732,6 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "taichung-江啟臣-a1965bcef880",
-      "countyId": "taichung",
-      "candidateId": "taichung-江啟臣",
-      "candidateName": "江啟臣",
-      "title": "台中市長政見會17日登場江啟臣閉關、何欣純行程空檔備戰| 政治 - 中央社 CNA",
-      "sourceName": "中央社 CNA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kaFBqanZtVVNLTkVWN3NFaXNMRGRlQnZUbnVKQ2VuYnAtWm92UElCMXl2czFja1JXNkg2UlUycHMyWXdjeERZdlJxUHMtcU9kNE5fVldKcmowRFlHWDZB?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
       "id": "taichung-江啟臣-d078b089c35f",
       "countyId": "taichung",
       "candidateId": "taichung-江啟臣",
@@ -2657,17 +2784,6 @@
       "sourceName": "公視新聞",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FeEdRVkc4SEkzcU9JZHhVTXBiWWZKS2F3MTBuaDZBM3ZDYk1wbTRpcERJVzJaZkFuamd5U1Brd2QwX0Nqek1FbzVYek1saWM?oc=5",
       "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "tainan-蕭燐洪-5e92223858b5",
-      "countyId": "tainan",
-      "candidateId": "tainan-蕭燐洪",
-      "candidateName": "蕭燐洪",
-      "title": "「我沒政見 只求正寢」台南市長候選人84歲蕭燐洪稱陪兒子選市長 - 經濟日報",
-      "sourceName": "經濟日報",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00SWM0MmYtbHdya3E3VG5MTWd1bGI5QUdNWVE4RDlvdmtLbkZiYk9xSzJQTjNzb2pzOXkzWUtzYUxSNVlLNFFpUHJtV0dKRG11T0dzMWNiSEdmRk3SAWBBVV95cUxNYnBpbEF3LXNxelNLeWRXRjQ5cEZZZmF0bkRXNXZyNHpqUEpxOVBldnIwb2QzN25HSlNtU0pzLVc5ZmtfWTk3NzFOT1h4LXhvVVZ5RE9Qc2VxbDFpZnExR0U?oc=5",
-      "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -2770,6 +2886,17 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
+      "id": "tainan-謝龍介-1c22ca4d89ee",
+      "countyId": "tainan",
+      "candidateId": "tainan-謝龍介",
+      "candidateName": "謝龍介",
+      "title": "陳亭妃、謝龍介沒辯論台南市長候選人2場政見會時間出爐| 2026九合一選舉 - UDN",
+      "sourceName": "UDN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mLU5WZjZZV0Z5aUNKVmxOX0RxZlEyRC1lVnhwUzZiVzNiQW5KdWxuTHJaSWlSN254cGhMdXNVdFp5UG9abEd6aGkyd0Vvb2JKcGRVMEk2SFY?oc=5",
+      "publishedAt": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
       "id": "tainan-謝龍介-41fe2554e2d3",
       "countyId": "tainan",
       "candidateId": "tainan-謝龍介",
@@ -2788,7 +2915,7 @@
       "title": "400年來首位台南女市長 陳亭妃允實踐政見 - 公視新聞",
       "sourceName": "公視新聞",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zLS05WVNBTjZBWXE3S3lRRHgtUFJHUjE3Q0JsMDFiRnpBVlFETFk4bDRzQi14WkdpU0lHQVRaWlIwTEVKRDJHbzVqb19kT1U?oc=5",
-      "publishedAt": "Sun, 29 Nov 2026 03:57:48 GMT",
+      "publishedAt": "Sun, 29 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -2880,6 +3007,17 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
+      "id": "tainan-陳亭妃-1c22ca4d89ee",
+      "countyId": "tainan",
+      "candidateId": "tainan-陳亭妃",
+      "candidateName": "陳亭妃",
+      "title": "陳亭妃、謝龍介沒辯論台南市長候選人2場政見會時間出爐| 2026九合一選舉 - UDN",
+      "sourceName": "UDN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mLU5WZjZZV0Z5aUNKVmxOX0RxZlEyRC1lVnhwUzZiVzNiQW5KdWxuTHJaSWlSN254cGhMdXNVdFp5UG9abEd6aGkyd0Vvb2JKcGRVMEk2SFY?oc=5",
+      "publishedAt": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
       "id": "tainan-陳亭妃-41fe2554e2d3",
       "countyId": "tainan",
       "candidateId": "tainan-陳亭妃",
@@ -2888,6 +3026,17 @@
       "sourceName": "中央社 CNA",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HOHlscEo1QmtWYzdqVkVqZExGc21mZFBXV29LTk5yT2VNLVpBajg3MjA5d0RiQXZJc1E4bUZxaXJ1WXBJLVM4TDdXSjNiWU9SMHEzR3o3RlQ1bXJZMTVz?oc=5",
       "publishedAt": "Sat, 28 Nov 2026 13:16:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "taipei-唐新民-a245293b9ad1",
+      "countyId": "taipei",
+      "candidateId": "taipei-唐新民",
+      "candidateName": "唐新民",
+      "title": "台北市長選舉政見發表會唐新民駁公報上照片太假| 2026九合一選舉 - UDN",
+      "sourceName": "UDN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mSlluRjZpMWhNR2ZsM2lTR3AtNUNSUURMVEN2QldYVWdhS3NROXoxQlQyU0NGcm9vektyLW54ZjBvekdOcVZtQ2V0M1BnUlRmLTd6S3JHY0c?oc=5",
+      "publishedAt": "Sat, 21 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -2909,18 +3058,7 @@
       "title": "2026台北市長當選結果／沈伯洋敗選承諾將政策建言彙整給蔣萬安 續當「台北研究員」 - UDN",
       "sourceName": "UDN",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Wa0d2VExZN3FvTWo4Nm1lcVRqZGNFVmpraGlUeUxPeDU3eDVCZVczWThad0FNR016NmxvaFZ6M3o2czM0V0lDdWZYTGlRMDhDTWRR0gFYQVVfeXFMTlJnX1VKam9DTkZZSUlHSE9McUlPX0V4cy1jM01tbWJncE14VkxyX1ktV1hRQUZfbXllc0Fla1MzRVZCcUJfQWJSYVJiT2dwMkV0NDFrb28xZA?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 12:28:48 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "taipei-沈伯洋-d4de24125c98",
-      "countyId": "taipei",
-      "candidateId": "taipei-沈伯洋",
-      "candidateName": "沈伯洋",
-      "title": "台北市長選戰／沈伯洋今公布選前之夜替代方案 蔣萬安願讓出市府路權 - Rti 中央廣播電臺",
-      "sourceName": "Rti 中央廣播電臺",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1STTFISDJMN2NISWNlYVdMVXBneEI1NURtdnRBTG9VeGRmSS0zU3BjTTBOSDVpV1k4MUJSZDRUY0NRTW5oaWlKc2NYVTFXZHV0cFlUR3ZPcXM?oc=5",
-      "publishedAt": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -2935,6 +3073,17 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
+      "id": "taipei-沈伯洋-5493f5b4ecda",
+      "countyId": "taipei",
+      "candidateId": "taipei-沈伯洋",
+      "candidateName": "沈伯洋",
+      "title": "台北市長選舉政見會沈伯洋邀市民踏出改善步伐| 地方 - 中央社 CNA",
+      "sourceName": "中央社 CNA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14cDBNR0FHS1F6anBEZ0pSUzViZlZmejhOTU1nYzdJVHpsay1NSU9mRC1SUk1RMDlNRkZ5dXBmejhYX1NuemYxcm5lRUFEUnpYUXZpOV82VV9qZWlBSGh3?oc=5",
+      "publishedAt": "Sat, 14 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
       "id": "taipei-沈伯洋-48a600b73740",
       "countyId": "taipei",
       "candidateId": "taipei-沈伯洋",
@@ -2943,17 +3092,6 @@
       "sourceName": "Yahoo新聞",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxNczJDUzAxR1VVNUF6cWRWcS01cWNZOFc1SzV6ekJySEhiX3lyb0ZLU0RFOGVPSFhJR2FUeWRxUnRrelJ0RG9ES0paaHdiWlk5a0N1aURYMDFHWDNWMklDSHNad1hxTDVJcVJJaGhTVzZ2V1Z0U0U3SWNZakhkQlhUWVRqN2hBNGN0UTRTUi1KdjU0bGFGVnZ2RUwzZ1RCckhTOUlyUE8tTjJxU1dHLTZEUng5d3lGejhFZ3p1eUdJMVdHMU04ZkpCSDVSMV9RNWFZcS1vTTJpUFdOdUVWNUxPOXRYWVgtSjRHc21QLWVRbThiUGI1TG0tUmlVM2xGSDlENDVULUx2VkRSN01BRWV4ZUx1WVlfa1lTTVl3UUF5MzZOczRjNHFSb1JzMUNpVWVaOGduamxIeFozSVpRQXcwcUxaUEpuS1RwQmYtQnhDZlJ2enotNmQzbHppM2ZBVGNhY2dsOE1FUlp5UnVqeHg3RU5ZWUdWaFVmQnp1amNRZU4yV2pEYTk4Rk05TUdoaEhrOFBINzYtTmxyWkNJbFlPQjZwZS10LWR3OUdWeU9RNVhpcWpFclRMTWhMcDgzTXVYYTdsV1NnZkVVT0M5c2hlTGlDWmllSUpoR3RlaEt4ZU9IUS1Ld3lQbElVcVQ0dw?oc=5",
       "publishedAt": "Sat, 21 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "taipei-沈伯洋-080e36ad399b",
-      "countyId": "taipei",
-      "candidateId": "taipei-沈伯洋",
-      "candidateName": "沈伯洋",
-      "title": "搶攻北市2萬原民票 沈伯洋、蔣萬安端政策 - 原住民族文化事業基金會",
-      "sourceName": "原住民族文化事業基金會",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4tal8wTFlSZ29LSXgwdlc2bjdoVzBLWVkyRmEyZW1hTGNKRF8tS1NCVldHTmxWczg0UnF2SHdTSlNQNFRUY3c?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -2986,29 +3124,7 @@
       "title": "2026台北市長當選結果／沈伯洋敗選承諾將政策建言彙整給蔣萬安 續當「台北研究員」 - UDN",
       "sourceName": "UDN",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Wa0d2VExZN3FvTWo4Nm1lcVRqZGNFVmpraGlUeUxPeDU3eDVCZVczWThad0FNR016NmxvaFZ6M3o2czM0V0lDdWZYTGlRMDhDTWRR0gFYQVVfeXFMTlJnX1VKam9DTkZZSUlHSE9McUlPX0V4cy1jM01tbWJncE14VkxyX1ktV1hRQUZfbXllc0Fla1MzRVZCcUJfQWJSYVJiT2dwMkV0NDFrb28xZA?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 12:28:48 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "taipei-蔣萬安-d4de24125c98",
-      "countyId": "taipei",
-      "candidateId": "taipei-蔣萬安",
-      "candidateName": "蔣萬安",
-      "title": "台北市長選戰／沈伯洋今公布選前之夜替代方案 蔣萬安願讓出市府路權 - Rti 中央廣播電臺",
-      "sourceName": "Rti 中央廣播電臺",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1STTFISDJMN2NISWNlYVdMVXBneEI1NURtdnRBTG9VeGRmSS0zU3BjTTBOSDVpV1k4MUJSZDRUY0NRTW5oaWlKc2NYVTFXZHV0cFlUR3ZPcXM?oc=5",
-      "publishedAt": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "taipei-蔣萬安-b774b7f12c9c",
-      "countyId": "taipei",
-      "candidateId": "taipei-蔣萬安",
-      "candidateName": "蔣萬安",
-      "title": "台北市長選舉政見會 蔣萬安：首場談市民減壓 | 地方 - 中央社 CNA",
-      "sourceName": "中央社 CNA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83dUhTMVFTT3I2MkFaamdwSzNyRFI3MXd0dDVQdEppTy1fVVdHZEVCZWtqeEw0V0FrUWsxc1ZyZTFGUjlsd3VaLXJFbGdNSXFRNjZTT3hMbHZ1eVdVdnlN?oc=5",
-      "publishedAt": "Sat, 14 Nov 2026 08:00:00 GMT",
+      "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -3023,17 +3139,6 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "taipei-蔣萬安-080e36ad399b",
-      "countyId": "taipei",
-      "candidateId": "taipei-蔣萬安",
-      "candidateName": "蔣萬安",
-      "title": "搶攻北市2萬原民票 沈伯洋、蔣萬安端政策 - 原住民族文化事業基金會",
-      "sourceName": "原住民族文化事業基金會",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4tal8wTFlSZ29LSXgwdlc2bjdoVzBLWVkyRmEyZW1hTGNKRF8tS1NCVldHTmxWczg0UnF2SHdTSlNQNFRUY3c?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
       "id": "taipei-蔣萬安-7c30a8b11303",
       "countyId": "taipei",
       "candidateId": "taipei-蔣萬安",
@@ -3045,13 +3150,24 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "taitung-吳秀華-9f48ce3d30d3",
+      "id": "taitung-吳秀華-dfa4cb7fef86",
       "countyId": "taitung",
       "candidateId": "taitung-吳秀華",
       "candidateName": "吳秀華",
-      "title": "台東縣長政見會攻防戰 吳秀華、陳瑩互揭家族與財產爭議 - UDN",
-      "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsdk5FM0c5Wll4Yi01UFpMWXk3dGJEeFRGQXo4Wk0yS01nWG05THBMdnoxSTh6Y25mZGs4NV9JbmMwcDRObzRfU2hJLUVxSlQwazdn0gFYQVVfeXFMUEVBcFBTSlk2bkd3LUoxMldQQ01JNWVrcEdlZjdFWHJUZUVYbklSZkw1eVl1YlRxMDU4NlBVb3g0dHF0TEl0VjNmd1BzSjBxaG9vYnZTbk5ieg?oc=5",
+      "title": "《台東縣長政見會 》陳瑩、吳秀華攻防 互揭家族、財產爭議 - 自由時報",
+      "sourceName": "自由時報",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oU1V3MlBaOXBMbnRETnZLWEZHMnpTQ3VMV3lmaGlabHJZSk5wMHZ3S1ZMaFIwUm9RemZQSDFOTEZOX1hUM0E3bEhpR0xaWTMtTmg4WlJmTUhyd3dGWVhybdIBZkFVX3lxTFAzbHJzTnlEN2FlN1ZzM1JkQ2R6TmtabjE2Z3ptZXVkV2gxUXJnanJHRGdOZE9lUXNSLS16VXRHeFl4UkxfcVMwYjNldU4tQmdGRFdtS1FqVVZTVVRfanVuQnEyTHpMUQ?oc=5",
+      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "taitung-吳秀華-3eaf86602d65",
+      "countyId": "taitung",
+      "candidateId": "taitung-吳秀華",
+      "candidateName": "吳秀華",
+      "title": "台東縣長政見會攻防戰 吳秀華、陳瑩互揭家族與財產爭議 - 經濟日報",
+      "sourceName": "經濟日報",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3S3dsNlZYYTFwdHpnaDZ0WHEzcm1DaFRya3d6MjJTMzNpZExHclVxY1VOb01taTJmemRfb2dXc21FNU9CeTNJbmttbmRQS1VBbkwyM3E1dzhiWEnSAWBBVV95cUxNMHFoQ2g1dHBJaElVX3BJMzYtTzhJMTM5WTNBTEhBdjNSN2Rvb2JKUTBGVFJuRmIzMWJXckRqN3ZZVkNkQkpUWGNDLW8xS2lfV1h2M2dDRlpXVjc4Yk9Eclo?oc=5",
       "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
@@ -3122,13 +3238,35 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "taitung-陳瑩-9f48ce3d30d3",
+      "id": "taitung-吳秀華-185bbffe342b",
+      "countyId": "taitung",
+      "candidateId": "taitung-吳秀華",
+      "candidateName": "吳秀華",
+      "title": "吳秀華領取當選證書做好準備12/25上任逐步落實政見- 政治新聞 - PChome Online 新聞",
+      "sourceName": "PChome Online 新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQV1VzaHZXaTk5SDk4cS1YN3R6MVFhZTJ6amIwVENDaWhJcGFTanJQSXdObzhxb0hnUXhoOFdMa3Nsdkl1OU1OdmVQRW02MmJjeGZ0dTQxN2cwSHZXc2JveVVMcXZOSUFMcFloY2RxZWtJUVVXQnhZTnk2OWs5LW1sOUoxbHFQRHlfekE?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 05:43:37 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "taitung-陳瑩-dfa4cb7fef86",
       "countyId": "taitung",
       "candidateId": "taitung-陳瑩",
       "candidateName": "陳瑩",
-      "title": "台東縣長政見會攻防戰 吳秀華、陳瑩互揭家族與財產爭議 - UDN",
-      "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsdk5FM0c5Wll4Yi01UFpMWXk3dGJEeFRGQXo4Wk0yS01nWG05THBMdnoxSTh6Y25mZGs4NV9JbmMwcDRObzRfU2hJLUVxSlQwazdn0gFYQVVfeXFMUEVBcFBTSlk2bkd3LUoxMldQQ01JNWVrcEdlZjdFWHJUZUVYbklSZkw1eVl1YlRxMDU4NlBVb3g0dHF0TEl0VjNmd1BzSjBxaG9vYnZTbk5ieg?oc=5",
+      "title": "《台東縣長政見會 》陳瑩、吳秀華攻防 互揭家族、財產爭議 - 自由時報",
+      "sourceName": "自由時報",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oU1V3MlBaOXBMbnRETnZLWEZHMnpTQ3VMV3lmaGlabHJZSk5wMHZ3S1ZMaFIwUm9RemZQSDFOTEZOX1hUM0E3bEhpR0xaWTMtTmg4WlJmTUhyd3dGWVhybdIBZkFVX3lxTFAzbHJzTnlEN2FlN1ZzM1JkQ2R6TmtabjE2Z3ptZXVkV2gxUXJnanJHRGdOZE9lUXNSLS16VXRHeFl4UkxfcVMwYjNldU4tQmdGRFdtS1FqVVZTVVRfanVuQnEyTHpMUQ?oc=5",
+      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "taitung-陳瑩-3eaf86602d65",
+      "countyId": "taitung",
+      "candidateId": "taitung-陳瑩",
+      "candidateName": "陳瑩",
+      "title": "台東縣長政見會攻防戰 吳秀華、陳瑩互揭家族與財產爭議 - 經濟日報",
+      "sourceName": "經濟日報",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3S3dsNlZYYTFwdHpnaDZ0WHEzcm1DaFRya3d6MjJTMzNpZExHclVxY1VOb01taTJmemRfb2dXc21FNU9CeTNJbmttbmRQS1VBbkwyM3E1dzhiWEnSAWBBVV95cUxNMHFoQ2g1dHBJaElVX3BJMzYtTzhJMTM5WTNBTEhBdjNSN2Rvb2JKUTBGVFJuRmIzMWJXckRqN3ZZVkNkQkpUWGNDLW8xS2lfV1h2M2dDRlpXVjc4Yk9Eclo?oc=5",
       "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
@@ -3141,6 +3279,17 @@
       "sourceName": "UDN",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1odS1vYVNxOWZTeGhoa0pIUmdXNk1PSU52dmdmeTRra25hblpfNFFKOVdTWUNBU0pUaWxTdHZjWnlnX3pCVzN4WXdfeENjbHRrT29nZUF1RXg?oc=5",
       "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "reason": "candidate_name_and_policy_term_matched"
+    },
+    {
+      "id": "taitung-陳瑩-d4eccb001037",
+      "countyId": "taitung",
+      "candidateId": "taitung-陳瑩",
+      "candidateName": "陳瑩",
+      "title": "台東縣長選戰 鞭炮事件掀選戰攻防 鄭麗君肯定陳瑩文化政見 - 經濟日報",
+      "sourceName": "經濟日報",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44V2dSRXJ3Vy1fZ3BZaUhEVlRRcWVyZjRscnhFYlF2SWVjUnQ3dW5Eby1ocXlkTm5KdHF1NXJaUHV5YUc4NHk4UkFHR1lIZnZlZDNEbmhPXzlVUm_SAWBBVV95cUxQYlVlQzB1cm9LZHduaGhFUk1XRWJPbkFSR0VkWEN2TUxDM1B6cF8xOUtTLUd5ekZqRUdLSnVJcllfeFdpbUlRYjVadF9DbzAwdTlnYmJ0WUQ3c1RzSzRFRUw?oc=5",
+      "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -3162,17 +3311,6 @@
       "title": "台東縣長選戰聚焦文化政策 陳瑩提設計長、吳秀華允研議文學館 - 經濟日報",
       "sourceName": "經濟日報",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxVXk0V1VFZVg1b293bk00UTFnZWdqNGU2eVN4Q3I0RmIyX0pLNjFXYjMyZTdpeW53ZUtSSUY3b0x4ZWdSejM3dDdYU0g4U1J6dlhLaDZIZmx2elXSAWBBVV95cUxPN1pxQmt4WVhIS3NqZHYwbDl5d3hVR3J0NDFaUGE2a3IzeTFKU2FGVWloSjFvVVpPYjRjTGpjckRsY09SeWh0UEF1QlNkZFp6cWFIUUdWc213WXk2aWRSNUM?oc=5",
-      "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "taitung-陳瑩-2d919ada232b",
-      "countyId": "taitung",
-      "candidateId": "taitung-陳瑩",
-      "candidateName": "陳瑩",
-      "title": "台東縣長選戰鞭炮事件掀選戰攻防鄭麗君肯定陳瑩文化政見| 2026九合一選舉 - UDN",
-      "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ScUczazhqYk9oOFdDUFZHS2M0cjVVd2p3bGVUTVd4YmlmM2I4cU9KdkJoMEd2dXFvaldSU1diVlRlN2t4NlFVdEFnenRMUnlZQ2JZeWtuSXE?oc=5",
       "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
@@ -3298,17 +3436,6 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "taoyuan-張善政-f3e30d1bfcea",
-      "countyId": "taoyuan",
-      "candidateId": "taoyuan-張善政",
-      "candidateName": "張善政",
-      "title": "桃園選戰張善政攻青年票 黃世杰打中央、地方合作建設 - 公視新聞",
-      "sourceName": "公視新聞",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rSjNESVM0djl5YjBYU08xVTJpdkIzX0RjNFBUUnJRRU5laXdEXy1fQTB0RDhraC0zYTV0RVlvTnBKRFBoUWJmYmNoOGc5dDQ?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
       "id": "taoyuan-張善政-c7d541d21b4b",
       "countyId": "taoyuan",
       "candidateId": "taoyuan-張善政",
@@ -3408,17 +3535,6 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "taoyuan-黃世杰-f3e30d1bfcea",
-      "countyId": "taoyuan",
-      "candidateId": "taoyuan-黃世杰",
-      "candidateName": "黃世杰",
-      "title": "桃園選戰張善政攻青年票 黃世杰打中央、地方合作建設 - 公視新聞",
-      "sourceName": "公視新聞",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rSjNESVM0djl5YjBYU08xVTJpdkIzX0RjNFBUUnJRRU5laXdEXy1fQTB0RDhraC0zYTV0RVlvTnBKRFBoUWJmYmNoOGc5dDQ?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
       "id": "taoyuan-黃世杰-c7d541d21b4b",
       "countyId": "taoyuan",
       "candidateId": "taoyuan-黃世杰",
@@ -3427,127 +3543,6 @@
       "sourceName": "UDN",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8tUVF6Vi1YTDg3UGZ3em1EVTNDdldVc3FXXy1yV043NkJGZU9KaHRfVC1BN2c0LWFTSWJIMDBnN2JLM0RSSHc5NGgxcFhMOF9OM1Nn0gFYQVVfeXFMTU13RUFZalluMVNmZkstX1lFWUU3Y2RCTHVZaXY1aVhHaTd2YU5wSkZCRUg4NFhad0FfSVJLc1A4Wm9CNTRFWWxTcFp3OFhQMmNvd3hRWi1XSg?oc=5",
       "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "taoyuan-黃世杰-14187fd96de0",
-      "countyId": "taoyuan",
-      "candidateId": "taoyuan-黃世杰",
-      "candidateName": "黃世杰",
-      "title": "黃世杰政見發表重啟亞矽創、清大醫院喊蓋國際級大型主題樂園| 2026九合一選舉 - UDN",
-      "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BM3gzcnNmdTdlUWh6Y2pCUE05RDBSUndsM0pSQW1JWVhsUWk5WUNkb01YN3lBcWV5aXpONlc5T2kzN2tudXp2R1N4ZVhvZXg4YW5tSkMxZ2k?oc=5",
-      "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "yilan-吳宗憲-6765319708a9",
-      "countyId": "yilan",
-      "candidateId": "yilan-吳宗憲",
-      "candidateName": "吳宗憲",
-      "title": "宜蘭政見攻防！吳宗憲6問 林國漳談願景 | 2026九合一選舉 - UDN",
-      "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzUmlvRS1EN29IQ05fYTJPeHZCSHNlbnY3NkFZOHd0cGNiQjBoYWVjTDRqM3ZjX3IzNzJ6WENKQkJjVzlTSmJtM0c2NlhFNG9xeTIyR0FrUXY?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "yilan-吳宗憲-40f4e4ddd942",
-      "countyId": "yilan",
-      "candidateId": "yilan-吳宗憲",
-      "candidateName": "吳宗憲",
-      "title": "宜蘭縣長政見會激辯！林國漳、吳宗憲互槓建設、紅錢與綠能 - 自由時報",
-      "sourceName": "自由時報",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MNGpVYW1ZQzk0S09Ed3JoZU4xQUVTTlh5OHdkZFJuYzBDc1I1bVVlcjgxdm5EdDRmb1pOUW40N2liTlBSaFhZczFKNGZRcEtoemZkdkxWT1ROb29Pc2tXaDFZbHNuUmJqaGfSAW9BVV95cUxQS0VnTUJmSmZjY19IYWw2cW5YRnpka2RzcXRmeWI1dVBhckVNUnhtOG5EcGc2bTV3Ymo5QUl4YVkxbWw0NTVrUldnSlh1aGQ5SmFwSHI1QzgwZ2VrbXJlU3FmenZaV21na2V0eTVxamM?oc=5",
-      "publishedAt": "Sat, 21 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "yilan-吳宗憲-210a7204752a",
-      "countyId": "yilan",
-      "candidateId": "yilan-吳宗憲",
-      "candidateName": "吳宗憲",
-      "title": "宜蘭縣長第二場政見會交鋒！吳宗憲提三大質問、五點反擊～林國漳主打「宜蘭製造」 - 葛瑪蘭新聞網",
-      "sourceName": "葛瑪蘭新聞網",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQWkQ5ajRncWc2MG96aGNzSktIOVdDR2VFbGVGekMxSUhjdkJYSTBYZkFkcXBYY2VqZmk3eUMxV2RjMVJQd2pkS1NyTGRyWlV0SGhPbEtISm1jRVE?oc=5",
-      "publishedAt": "Sat, 21 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "yilan-吳宗憲-34d5e5626906",
-      "countyId": "yilan",
-      "candidateId": "yilan-吳宗憲",
-      "candidateName": "吳宗憲",
-      "title": "宜蘭縣長選舉第2場政見會 吳宗憲、林國漳交鋒 (圖) - Yahoo新聞",
-      "sourceName": "Yahoo新聞",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOME9STGVqc09LbDdnQnluaWtkeDdxQjZ0WWctTUVXN2ItNkRCMmZrdVN0RmI2TUVkaTJmdS1XM284c1FvcFd2UEdIbXhQNlRrdERnblRIUWtYM1VSdXdJaFk0aWZRWTg3Z3FialpzZGQyeXpWd3pOajVIZ2NCRlRvNmlkZENVdGVLZjZ3bV9rUU8tTEZLWi1MdDZacnFNeXVtTzdpWnczckZRSXJvTV8zRFRSWGVHLUJqdWdoOWtwVDRhUWtBN21CUG15a0FGTnhjRHQwLV9aTmhwWEdmRk9UT21KenAxcG0yN1RnckJBWEl1MkJmNUtxSGhPSmo0WVRzNzJTTDFxdUhLbkFlcVZ5RDlHNGVnZTl2ajJsR1BTay1jOHo2LUV6bW1wS3RrNTFja2JPUWlNbFdFbVVOaHpQaVQtdHd5MVhi?oc=5",
-      "publishedAt": "Sat, 21 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "yilan-吳宗憲-7c3b0161d7c2",
-      "countyId": "yilan",
-      "candidateId": "yilan-吳宗憲",
-      "candidateName": "吳宗憲",
-      "title": "宜蘭縣長選舉首場政見發表會吳宗憲與林國漳雙方直球互槓 - Yahoo新聞",
-      "sourceName": "Yahoo新聞",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPYjYzY2NFdE9QNEhtVzdOQ3l3OENpZGdrTFNtazNjWkVCbG5hZ1RrZkIzOHZuUjE1RFBSblFFdXV5eWNkWDRacEtGVzJNMFVTNW5TV0w5Q3dMbUd3ekVNUHU4N1lnRHNhbWZHcmNuaWkwbGdNeGdzVmVhZU9XRVROb0tMMzVUTXBsVUNjRTZ4Z2Q0Skk5Nm4xTmdaNG9yRmFKd0JzMTZydHkzYV9KWTNpeHVuWnFTcTA0anRTQ3F3Y05QdmZqM09KdEE5bWlQZjRtOF9rcTAtYS00NHNRQ0xEMlNnX3NLejR6dFZmTUUySlBCUHBnM2V6NWVOSDVHWS1UUU1LT0t5R0ZGQlY1LWlBU1l4WjZZRWNOaGRXUXVUSWpqZVZuWms5TGo1NGVHT0RLemkzOUp2OUc1aXdwZzB6Y2NVYV9yMXBjYldteE51VlRyTDBTMl9JekpONm90cjFjUUozWU5MS1BfVXNJcjZiQUtUWUg4Q0l4NzZKZzFGWkxLSmljU2UzMFBVMA?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "yilan-吳宗憲-f3d20881431a",
-      "countyId": "yilan",
-      "candidateId": "yilan-吳宗憲",
-      "candidateName": "吳宗憲",
-      "title": "宜蘭縣長首場政見會今登場 林國漳「直球對決」促吳宗憲正面回應 - 自由時報",
-      "sourceName": "自由時報",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLMXYzZ2FZS25VZDF4T3ZkRmI5a2o3ZFVEdFl1VWFaWTlOTlJKYWVsUV80ZElyNkpnZXNxLWtjdGVheUF6RXpHdjllWGhKMFdLNXE1MXR6eGlZcDBKeDVXMWZNNWo1Y0JtWnfSAW9BVV95cUxObFlUelpEYzU5VExfRFp5eE1yUVVMVkhnMjJqZ2dVWEdBX3hhSVNveTJxRVBiSHVpS1p0aS1aVTJTOWFaeENodTFoVmRweVVkbnR2YUhhejVIOXlBU1ZtNld4Z2QtVmhaeTEycFJ1eVk?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "yilan-吳宗憲-22b6a3d94e7f",
-      "countyId": "yilan",
-      "candidateId": "yilan-吳宗憲",
-      "candidateName": "吳宗憲",
-      "title": "政見會時間不夠…吳宗憲再下戰帖邀辯論 林國漳說時間來不及了 | 2026九合一選舉 - UDN",
-      "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RQnFSOUlLd0VaYnJsU1QwMDJHR1plcW1tWGszTURKZ2t6MFNpQUtGVndLc1hlb0NPLUhwY3ZrV2RqNlVVU3EtYk9DaVRiS2dQMGxURGYwOTk?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "yilan-林國漳-6765319708a9",
-      "countyId": "yilan",
-      "candidateId": "yilan-林國漳",
-      "candidateName": "林國漳",
-      "title": "宜蘭政見攻防！吳宗憲6問 林國漳談願景 | 2026九合一選舉 - UDN",
-      "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzUmlvRS1EN29IQ05fYTJPeHZCSHNlbnY3NkFZOHd0cGNiQjBoYWVjTDRqM3ZjX3IzNzJ6WENKQkJjVzlTSmJtM0c2NlhFNG9xeTIyR0FrUXY?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "yilan-林國漳-bbcb350fba9e",
-      "countyId": "yilan",
-      "candidateId": "yilan-林國漳",
-      "candidateName": "林國漳",
-      "title": "宜蘭縣長政見會 林國漳提觀光升級、農業補助與長照政策 - Taiwan News",
-      "sourceName": "Taiwan News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5dWFFXzRCeWRWb091VU5MQnNQS2ROckZrRkM4bURYbFRrVUNXb1Rid3UxdWktRkxDdk9OaTRvX2JVNzhaS3ZJdXBTdzlOeTMxSVpEVDRFdWw?oc=5",
-      "publishedAt": "Sun, 22 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "yilan-林國漳-40f4e4ddd942",
-      "countyId": "yilan",
-      "candidateId": "yilan-林國漳",
-      "candidateName": "林國漳",
-      "title": "宜蘭縣長政見會激辯！林國漳、吳宗憲互槓建設、紅錢與綠能 - 自由時報",
-      "sourceName": "自由時報",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MNGpVYW1ZQzk0S09Ed3JoZU4xQUVTTlh5OHdkZFJuYzBDc1I1bVVlcjgxdm5EdDRmb1pOUW40N2liTlBSaFhZczFKNGZRcEtoemZkdkxWT1ROb29Pc2tXaDFZbHNuUmJqaGfSAW9BVV95cUxQS0VnTUJmSmZjY19IYWw2cW5YRnpka2RzcXRmeWI1dVBhckVNUnhtOG5EcGc2bTV3Ymo5QUl4YVkxbWw0NTVrUldnSlh1aGQ5SmFwSHI1QzgwZ2VrbXJlU3FmenZaV21na2V0eTVxamM?oc=5",
-      "publishedAt": "Sat, 21 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     }
   ]

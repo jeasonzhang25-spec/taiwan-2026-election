@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T05:52:28.025582+00:00",
+  "generatedAt": "2026-12-18T13:18:12.214372+00:00",
   "summary": {
     "candidateCount": 81,
     "coveredCandidateCount": 43,
     "verifiedPolicyCount": 132,
     "monitoredFeedCount": 22,
-    "successfulFeedCount": 22,
-    "failedFeedCount": 0,
-    "reviewQueueCount": 179
+    "successfulFeedCount": 21,
+    "failedFeedCount": 1,
+    "reviewQueueCount": 162
   },
   "candidates": [
     {
@@ -63,7 +63,7 @@
       "candidateId": "newtaipei-蘇巧慧",
       "candidateName": "蘇巧慧",
       "verifiedPolicyCount": 5,
-      "reviewQueueCount": 5,
+      "reviewQueueCount": 0,
       "status": "verified"
     },
     {
@@ -71,7 +71,7 @@
       "candidateId": "newtaipei-李四川",
       "candidateName": "李四川",
       "verifiedPolicyCount": 5,
-      "reviewQueueCount": 10,
+      "reviewQueueCount": 0,
       "status": "verified"
     },
     {
@@ -215,7 +215,7 @@
       "candidateId": "keelung-童子瑋",
       "candidateName": "童子瑋",
       "verifiedPolicyCount": 9,
-      "reviewQueueCount": 12,
+      "reviewQueueCount": 11,
       "status": "verified"
     },
     {
@@ -647,7 +647,7 @@
       "candidateId": "lienchiang-王忠銘",
       "candidateName": "王忠銘",
       "verifiedPolicyCount": 0,
-      "reviewQueueCount": 8,
+      "reviewQueueCount": 7,
       "status": "monitoring"
     },
     {
@@ -706,7 +706,7 @@
       "countyId": "keelung",
       "url": "https://news.google.com/rss/search?q=2026%20%E5%9F%BA%E9%9A%86%E5%B8%82%20%E9%95%B7%20%E9%81%B8%E8%88%89%20%28%E6%94%BF%E8%A6%8B%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E9%A1%98%E6%99%AF%20OR%20%E6%96%B9%E6%A1%88%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "status": "reachable",
-      "itemCount": 23
+      "itemCount": 22
     },
     {
       "countyId": "kinmen",
@@ -718,7 +718,7 @@
       "countyId": "lienchiang",
       "url": "https://news.google.com/rss/search?q=2026%20%E9%80%A3%E6%B1%9F%E7%B8%A3%20%E9%95%B7%20%E9%81%B8%E8%88%89%20%28%E6%94%BF%E8%A6%8B%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E9%A1%98%E6%99%AF%20OR%20%E6%96%B9%E6%A1%88%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "status": "reachable",
-      "itemCount": 13
+      "itemCount": 12
     },
     {
       "countyId": "miaoli",
@@ -735,8 +735,8 @@
     {
       "countyId": "newtaipei",
       "url": "https://news.google.com/rss/search?q=2026%20%E6%96%B0%E5%8C%97%E5%B8%82%20%E9%95%B7%20%E9%81%B8%E8%88%89%20%28%E6%94%BF%E8%A6%8B%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E9%A1%98%E6%99%AF%20OR%20%E6%96%B9%E6%A1%88%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "status": "reachable",
-      "itemCount": 15
+      "status": "unreachable",
+      "itemCount": 0
     },
     {
       "countyId": "penghu",
@@ -793,7 +793,12 @@
       "itemCount": 0
     }
   ],
-  "failedFeeds": [],
+  "failedFeeds": [
+    {
+      "countyId": "newtaipei",
+      "reason": "HTTPError"
+    }
+  ],
   "reviewQueue": [
     {
       "id": "changhua-陳素月-88f7e38948ad",
@@ -1016,13 +1021,13 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "hsinchu-city-高虹安-a3a94a4ee233",
+      "id": "hsinchu-city-高虹安-3ca412f404b8",
       "countyId": "hsinchu-city",
       "candidateId": "hsinchu-city-高虹安",
       "candidateName": "高虹安",
-      "title": "2026新竹市長當選結果／「這一票的分量會記在心裡」高虹安連任 喊話不分黨派研議對手政見 - UDN",
+      "title": "2026新竹市長當選結果／「這一票的分量會記在心裡」高虹安連任喊話不分黨派研議對手政見| 2026九合一選舉 - UDN",
       "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYk4xaWd5TnlaUnpqWGJwZW8wU2dQd0N6d21Pa2pnS2FRbEVIcF9iWmpzbktFdDBHaVZLQXgzNThscU50bGhSVGFydHFkWklEQWJV0gFYQVVfeXFMTWpGRFE0MXV3dXlScF9DLTNXaVZNeFBJNVNERjUyTDh0dnJzUXZNSy1EWnVwOTR5VkVmR2RYaW9SSW52VGI1UkttdnBHN1BQemVpWTlJUUZfZg?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hSDM4NXloeUN3TmJYV0gwMEJ6bHNrbWVHRlo1YktyRzZFbHZEMGpEWWJFVTJNZXdIMHRwNXJGRFQ1N3E1MVlvRkp4OUFJaGJsMHg3cXNCaFc?oc=5",
       "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
@@ -1178,17 +1183,6 @@
       "sourceName": "經濟日報",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EVk9lTGVBZlYzUHZZdWtJYkR1N3pIUGgzR2tWYTcybUs0ZzJqRFgxRHB4Vm1TTkpjWUkzVHM0NURwSEFybUp0aUJMa3ZRRUJyVXc1UU45Vzc4ZHfSAWBBVV95cUxONjlyUF8tU0JJMF9DSnJtMzl6aWdvSVRrM2g3ZzNDLV9ZNENzSURXZmFROWpQdTBQYUV0RUxRNTFiRUJ2VXpxYXJPNkQxSWFPR1FfVnNYQ2hGcWhGM1dhRE8?oc=5",
       "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "keelung-童子瑋-1b10c1f235df",
-      "countyId": "keelung",
-      "candidateId": "keelung-童子瑋",
-      "candidateName": "童子瑋",
-      "title": "基隆市長政見會》台肥一廠廢土止步！童子瑋：將規劃西岸後勤維修基地 - 自由時報",
-      "sourceName": "自由時報",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpX0VWQThJVnE2aW5pbVBMVks0VVpUNmlRZXUwemdwV2Y4R0hWRldPUGlMUUMxMTZzUzBncnd1M1VWUWJXY19aYVRpbjNyV0dvb29WbVZSbGZtaHlaMTJZTjZEblRBQl8wblHSAW9BVV95cUxQUVF0UlM4bnBQMkVLVTZXODVwQkZHeVBxTFNhdTdxd0FPRFlvcm1jUXZwR25QeTI1NGNxUVVja3ZQS3kwNWNtVXJJeWRVTFZvZXM5YXdXT0RjZVJrVHRLRmg2R21TRFZ3QXdkLV9TNm8?oc=5",
-      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
@@ -1522,17 +1516,6 @@
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
-      "id": "lienchiang-王忠銘-d60d991aa8e0",
-      "countyId": "lienchiang",
-      "candidateId": "lienchiang-王忠銘",
-      "candidateName": "王忠銘",
-      "title": "王忠銘成立競總 推韌性馬祖願景 | 2026九合一選舉 - UDN",
-      "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84anFwRTR1V013TU84S2xFNks0S3JVQWducmJqbVVYWjZUSUZ2QnozeDdfanR1MFNXN0dBdnpnUnhjV2FPdzZKNW1EMlBiTlIzY20wdTNqSlk?oc=5",
-      "publishedAt": "Mon, 09 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
       "id": "lienchiang-王忠銘-86f6afcb2686",
       "countyId": "lienchiang",
       "candidateId": "lienchiang-王忠銘",
@@ -1849,171 +1832,6 @@
       "sourceName": "UDN",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6UmF0TVJVX2pGTWYzTzdUU1B0RTNUSW42NWRqRF9jYmtfeWg3a0xMS1p1d2xyd3hCU204V2hvQVNXLUFXVV9rTGh3eUpyZlZUOWs00gFYQVVfeXFMTXNOX0UwaU8ybnFmVW1tSjBFNFlKWU40RGd0ZHJnYmdzWUZpUTB6c0VQTnRaRXZPRTRfb2o0a2p6dWtFcEg4SWdDaURLUnFWT1ZzSWVfNjAzZw?oc=5",
       "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "newtaipei-李四川-2b64cf575d0d",
-      "countyId": "newtaipei",
-      "candidateId": "newtaipei-李四川",
-      "candidateName": "李四川",
-      "title": "2026新北市長政見比較》李四川、蘇巧慧交通、都更、福利政策一次看 - 商業周刊",
-      "sourceName": "商業周刊",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VR0JDZHFHd011VHRLR0ZjaWk0WHk2YWN3U2VoM04tS2lLYS1lc0NEWDJUZ0g5aDI1TUhBVEVVNmZyT2RtaVhmbW50QUhQSElQamxwZUlqY1lDc1VUNTdsMGRR?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "newtaipei-李四川-7bd502b95bb2",
-      "countyId": "newtaipei",
-      "candidateId": "newtaipei-李四川",
-      "candidateName": "李四川",
-      "title": "2026新北市長當選結果／靠口碑不靠口號！李四川鐵槌拚建設從最強副手走向新北市長| 2026九合一選舉 - UDN",
-      "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYMEVSZFFtUkQ5aDdmQnpYOEdlRHdCbEZjM2NJYU9QREw3bDl6bVhhVV9OLUVVVUhXOGdEWE0zMDFOeWl1ZmdBRGJ2NEd0My1fQTI5WEJPOVo?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "newtaipei-李四川-fdc270c92d9f",
-      "countyId": "newtaipei",
-      "candidateId": "newtaipei-李四川",
-      "candidateName": "李四川",
-      "title": "【新北市長選舉】李四川宣布勝選：將運用40年的公務經驗好好建設新北 - Taiwan News",
-      "sourceName": "Taiwan News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXeE43c2lOSkIwY0ItZWV6MkZzLW9aSlA3R2pPM19NYlRQbmhfcUtKRVJRaDh5WXFtcE9wazh5RVg3LVRNVHA4U2VCZFJhMU9BR2xFWndxWFQ?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "newtaipei-李四川-0d212c5731bd",
-      "countyId": "newtaipei",
-      "candidateId": "newtaipei-李四川",
-      "candidateName": "李四川",
-      "title": "新北市長政見發表會登場 李四川、蘇巧慧交鋒都更與交通建設 - 公視新聞",
-      "sourceName": "公視新聞",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xNlpFS3p4U1BaUXFrQmdleGxzbTlQc2xVTTEwTEFwZDYxVVp3Zy1jYTR4WFZmVDFlalVFcDZGb1VralQ0M1JRZ3Jhc2tjRXc?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "newtaipei-李四川-330c255dde24",
-      "countyId": "newtaipei",
-      "candidateId": "newtaipei-李四川",
-      "candidateName": "李四川",
-      "title": "新北市長選戰／李四川勝選感謝市民託付 承諾接棒侯友宜建設新北 - Rti 中央廣播電臺",
-      "sourceName": "Rti 中央廣播電臺",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NYWl4MDgzLW13RW5Pb0o2a1pvcV9nM2dQQ3BEel9zYjVFLXdVdGxPZ1o5OU5odHhLSFZ0SjM5Wkczczk2NzBadm82dEVDN0JZS2VwTzVaRk0?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 13:36:52 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "newtaipei-李四川-2d56c5ccf63d",
-      "countyId": "newtaipei",
-      "candidateId": "newtaipei-李四川",
-      "candidateName": "李四川",
-      "title": "李四川宣布當選！承諾採納有益新北政見：讓城市更安全、幸福 - 非凡新聞台",
-      "sourceName": "非凡新聞台",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2LW04TmFHaFNYSmVDTDREbmxzWllveTB1c1lTSmNjY3kzbFJ5bFNPSFo3R0piZXJkYmxsak9CVjgwclZlOVJ6Vm1vdnBGQS1zVUkyMlIxNWYzM2J5aVdB?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "newtaipei-李四川-86115e984f1a",
-      "countyId": "newtaipei",
-      "candidateId": "newtaipei-李四川",
-      "candidateName": "李四川",
-      "title": "李四川將請益侯友宜市政蘇巧慧政見納評估| 政治 - 中央社 CNA",
-      "sourceName": "中央社 CNA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNSmk0MVJUQTBrMnZMWjVjQ2ZUa0NHcWVYeTBiRFpTVVUtVTI0ZGRwYjJrNkd6Y09yOFlSd2QyX1NNcTIwRTJXZVVfYXBRMDZoWVZvYTl0TXhGc3lOekdj?oc=5",
-      "publishedAt": "Sun, 29 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "newtaipei-李四川-d5db836220fe",
-      "countyId": "newtaipei",
-      "candidateId": "newtaipei-李四川",
-      "candidateName": "李四川",
-      "title": "李四川稱蘇巧慧是可敬對手 點名東北角觀光政見納入評估 - UDN",
-      "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qNGRjYjMwQk1jU2tjRDFERTJUWU9XMG5rdDAzcFNLX1VzbE85aWp2SE92SU12ZDlHbTRZWmRwZGREWTYzVzRDVGJDMUdIbUZtWEJv0gFYQVVfeXFMTVJ6WjlmN1psdDRsSVJvYm9KVmJGUU1SUmZFMUtoTG51Zzc1NDI2SlNydXd2WEN5bmpVZDRTRHBCcHZtY0FIbXFwZ2pYRE5NRHpWQVBicXpzMw?oc=5",
-      "publishedAt": "Sun, 29 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "newtaipei-李四川-f4ae64436a87",
-      "countyId": "newtaipei",
-      "candidateId": "newtaipei-李四川",
-      "candidateName": "李四川",
-      "title": "李四川蘆社大橋政見 侯友宜：2年前已提出規劃 - 自由時報",
-      "sourceName": "自由時報",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jMFN6X2cwMkVOTWRLczJpT2NLUElEVFhTUndaQzZaT3RjM0M4bnYxRERaMXlHU3RFZDBlQnA1bWh2RVJGN1JqVjk3aDdLeVA3ajJhaGU3eFJwdVdWdWFuRGRqdVFfTllUZGfSAW9BVV95cUxQZTJwSF9tekstZVNaNkxoTG9fQUF4MkVUVF9peEZHZHJwRFg4Z1pLM0xDMlR3RFV1ZmphVnhpNzRHSzhtZlBwLVFYRlhrdWNqdEdsbDhReTRoTGMyd1dPWVVpdDZRVGl3aUtrdjZleHc?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "newtaipei-李四川-f16021b030e7",
-      "countyId": "newtaipei",
-      "candidateId": "newtaipei-李四川",
-      "candidateName": "李四川",
-      "title": "李四川變奶昔大哥，板一選前之夜藏「奪天下」玄機？反對蘇巧慧成立都更局，新北政見高下何判？ - 城市學",
-      "sourceName": "城市學",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45eHAxR09FLUdiMDBEM0xOTXJ2b2NYNkNybVh5ZGJkM0ZiT2J5Q3RoT3J1ZVQ2YnJvUjBUSHpRay0wUmppaFd6bUpVbUJBbWM?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "newtaipei-蘇巧慧-2b64cf575d0d",
-      "countyId": "newtaipei",
-      "candidateId": "newtaipei-蘇巧慧",
-      "candidateName": "蘇巧慧",
-      "title": "2026新北市長政見比較》李四川、蘇巧慧交通、都更、福利政策一次看 - 商業周刊",
-      "sourceName": "商業周刊",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VR0JDZHFHd011VHRLR0ZjaWk0WHk2YWN3U2VoM04tS2lLYS1lc0NEWDJUZ0g5aDI1TUhBVEVVNmZyT2RtaVhmbW50QUhQSElQamxwZUlqY1lDc1VUNTdsMGRR?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "newtaipei-蘇巧慧-0d212c5731bd",
-      "countyId": "newtaipei",
-      "candidateId": "newtaipei-蘇巧慧",
-      "candidateName": "蘇巧慧",
-      "title": "新北市長政見發表會登場 李四川、蘇巧慧交鋒都更與交通建設 - 公視新聞",
-      "sourceName": "公視新聞",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xNlpFS3p4U1BaUXFrQmdleGxzbTlQc2xVTTEwTEFwZDYxVVp3Zy1jYTR4WFZmVDFlalVFcDZGb1VralQ0M1JRZ3Jhc2tjRXc?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "newtaipei-蘇巧慧-86115e984f1a",
-      "countyId": "newtaipei",
-      "candidateId": "newtaipei-蘇巧慧",
-      "candidateName": "蘇巧慧",
-      "title": "李四川將請益侯友宜市政蘇巧慧政見納評估| 政治 - 中央社 CNA",
-      "sourceName": "中央社 CNA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNSmk0MVJUQTBrMnZMWjVjQ2ZUa0NHcWVYeTBiRFpTVVUtVTI0ZGRwYjJrNkd6Y09yOFlSd2QyX1NNcTIwRTJXZVVfYXBRMDZoWVZvYTl0TXhGc3lOekdj?oc=5",
-      "publishedAt": "Sun, 29 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "newtaipei-蘇巧慧-d5db836220fe",
-      "countyId": "newtaipei",
-      "candidateId": "newtaipei-蘇巧慧",
-      "candidateName": "蘇巧慧",
-      "title": "李四川稱蘇巧慧是可敬對手 點名東北角觀光政見納入評估 - UDN",
-      "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qNGRjYjMwQk1jU2tjRDFERTJUWU9XMG5rdDAzcFNLX1VzbE85aWp2SE92SU12ZDlHbTRZWmRwZGREWTYzVzRDVGJDMUdIbUZtWEJv0gFYQVVfeXFMTVJ6WjlmN1psdDRsSVJvYm9KVmJGUU1SUmZFMUtoTG51Zzc1NDI2SlNydXd2WEN5bmpVZDRTRHBCcHZtY0FIbXFwZ2pYRE5NRHpWQVBicXpzMw?oc=5",
-      "publishedAt": "Sun, 29 Nov 2026 08:00:00 GMT",
-      "reason": "candidate_name_and_policy_term_matched"
-    },
-    {
-      "id": "newtaipei-蘇巧慧-f16021b030e7",
-      "countyId": "newtaipei",
-      "candidateId": "newtaipei-蘇巧慧",
-      "candidateName": "蘇巧慧",
-      "title": "李四川變奶昔大哥，板一選前之夜藏「奪天下」玄機？反對蘇巧慧成立都更局，新北政見高下何判？ - 城市學",
-      "sourceName": "城市學",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45eHAxR09FLUdiMDBEM0xOTXJ2b2NYNkNybVh5ZGJkM0ZiT2J5Q3RoT3J1ZVQ2YnJvUjBUSHpRay0wUmppaFd6bUpVbUJBbWM?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
       "reason": "candidate_name_and_policy_term_matched"
     },
     {
